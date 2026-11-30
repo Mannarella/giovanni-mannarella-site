@@ -1,27 +1,11 @@
 [
   {
     "apertura": "Aperto",
-    "fondo": "Regione Toscana (FSE+)",
-    "titolo": "Finanziamenti per la promozione e la diffusione dell'apprendistato duale: il bando 2026",
-    "scadenza": "30 nov 2026",
+    "fondo": "Fon.Ter",
+    "titolo": "Avviso n. 1/2026 Aperto - Percorsi Formativi a Catalogo (II sessione)",
+    "scadenza": "11 dic 2026",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/finanziamenti-per-la-promozione-e-la-diffusione-dell-apprendistato-duale-il-bando-2026"
-  },
-  {
-    "apertura": "Aperto",
-    "fondo": "Regione Emilia-Romagna (FESR)",
-    "titolo": "Fondo Energia (Fondo Multiscopo - Priorità 2)",
-    "scadenza": "30 nov 2026",
-    "stato": "Aperto",
-    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia"
-  },
-  {
-    "apertura": "Aperto",
-    "fondo": "Regione Emilia-Romagna (FESR)",
-    "titolo": "Fondo Starter (Fondo Multiscopo - Priorità 1)",
-    "scadenza": "30 nov 2026",
-    "stato": "Aperto",
-    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-starter"
+    "link": "https://www.fonter.it/2026/11/avviso-n-1-2026-aperto-apertura-piattaforma-iia-sessione/"
   },
   {
     "apertura": "Aperto",
@@ -57,14 +41,6 @@
   },
   {
     "apertura": "Aperto",
-    "fondo": "Fondimpresa",
-    "titolo": "Avviso 4/2024 - Formazione in Paesi Terzi",
-    "scadenza": "31 dic 2026",
-    "stato": "Aperto",
-    "link": "https://www.fondimpresa.it/i-canali-di-finanziamento/conto-di-sistema/avviso-4-2024-formazione-in-paesi-terzi"
-  },
-  {
-    "apertura": "Aperto",
     "fondo": "Regione Toscana (FESR)",
     "titolo": "Produzioni artigianali e industriali: contributi per la registrazione IGP, anche in forma di voucher",
     "scadenza": "31 dic 2026",
@@ -73,11 +49,35 @@
   },
   {
     "apertura": "Aperto",
+    "fondo": "Regione Friuli Venezia Giulia (FSE+)",
+    "titolo": "ConImpresa - Apprendiamo @ lavoriamo in FVG: Formazione continua per le imprese",
+    "scadenza": "31 dic 2026",
+    "stato": "Aperto",
+    "link": "https://incentivi.regione.fvg.it/incentivi_dettaglio.aspx?ID=3412d587-ed1f-4851-a5ef-384818d1a656&GUID=3412d587-ed1f-4851-a5ef-384818d1a656&PreviewKey=qpvbm5kzumecv4hcps2km0pd&AltID=1401"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Friuli Venezia Giulia (FESR)",
+    "titolo": "Competenze per la transizione industriale: Catalogo Formativo S4 - intervento a4.1.1",
+    "scadenza": "31 dic 2026",
+    "stato": "Aperto",
+    "link": "https://bandiformazione.regione.fvg.it/fop2011/Bandi/Dettaglio.aspx?Id=7301"
+  },
+  {
+    "apertura": "Aperto",
     "fondo": "Regione Toscana (FSE+)",
     "titolo": "Contributi ai datori di lavoro per l'occupazione di tirocinanti under 35: il bando 2026",
     "scadenza": "10 gen 2027",
     "stato": "Aperto",
     "link": "https://www.regione.toscana.it/-/contributi-ai-datori-di-lavoro-per-l-occupazione-di-tirocinanti-under-35-il-bando-2026"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Toscana (FSE+)",
+    "titolo": "Incentivi ai datori di lavoro privati per l'occupazione dei disoccupati, annualità 2023-2025 e 2026-2027",
+    "scadenza": "10 gen 2027",
+    "stato": "Aperto",
+    "link": "https://www.regione.toscana.it/-/incentivi-ai-datori-di-lavoro-privati-per-l-occupazione-dei-disoccupati-annualit%C3%A0-2023-2025"
   },
   {
     "apertura": "Aperto",
@@ -134,6 +134,22 @@
     "scadenza": "20 gen 2027",
     "stato": "Aperto",
     "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-open-voucher-52026-settori-creditizio-finanziario-assicurativo"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Emilia-Romagna (FESR)",
+    "titolo": "Fondo Energia (Fondo Multiscopo - Priorità 2)",
+    "scadenza": "28 gen 2027",
+    "stato": "Aperto",
+    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Emilia-Romagna (FESR)",
+    "titolo": "Fondo Starter (Fondo Multiscopo - Priorità 1)",
+    "scadenza": "28 gen 2027",
+    "stato": "Aperto",
+    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-starter"
   },
   {
     "apertura": "Aperto",
@@ -318,14 +334,6 @@
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
     "link": "https://calabriaeuropa.regione.calabria.it/bando/oikos-calabria/"
-  },
-  {
-    "apertura": "24 nov 2026",
-    "fondo": "Fon.Ter",
-    "titolo": "Avviso n. 1/2026 Aperto - Percorsi Formativi a Catalogo (II sessione)",
-    "scadenza": "11 dic 2026",
-    "stato": "In apertura",
-    "link": "https://www.fonter.it/2026/11/avviso-n-1-2026-aperto-apertura-piattaforma-iia-sessione/"
   },
   {
     "apertura": "01 dic 2026",
