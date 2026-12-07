@@ -1,43 +1,63 @@
 [
   {
-    "apertura": "Aperto",
+    "apertura": "24 nov 2026",
     "fondo": "Fon.Ter",
     "titolo": "Avviso n. 1/2026 Aperto - Percorsi Formativi a Catalogo (II sessione)",
     "scadenza": "11 dic 2026",
     "stato": "Aperto",
-    "link": "https://www.fonter.it/2026/11/avviso-n-1-2026-aperto-apertura-piattaforma-iia-sessione/"
+    "link": "https://www.fonter.it/2026/11/avviso-n-1-2026-aperto-apertura-piattaforma-iia-sessione/",
+    "sintesi": "Seconda sessione di presentazione dell'Avviso 1/2026 Aperto di Fon.Ter per percorsi formativi a catalogo. Le richieste di contributo si presentano sulla Piattaforma On-Line FonTer, attiva dal 24 novembre 2026.",
+    "presentazione": "Piattaforma On-Line FonTer: validazione e presentazione del formulario entro le 23:59 dell'11 dicembre 2026; invio della documentazione obbligatoria entro le 23:59 del 18 dicembre 2026. Il mancato rispetto dei termini comporta la non ammissibilità del progetto."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "01 apr 2025",
     "fondo": "FonARCom",
     "titolo": "Avviso 02/2025 - Dirigenti",
     "scadenza": "18 dic 2026",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-02-2025-dirigenti/"
+    "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-02-2025-dirigenti/",
+    "sintesi": "Avviso a sportello per il finanziamento di piani di formazione continua rivolti ai dirigenti delle aziende aderenti a FonARCom. Il piano va prima condiviso con le Parti Sociali e poi trasmesso al Fondo.",
+    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "1.000.000,00 €",
+    "presentazione": "Sportello su FARC Interattivo. Invio alle Parti Sociali per il parere entro le 16:00 del 18 novembre 2026; trasmissione al Fondo dei piani condivisi entro le 16:00 del 18 dicembre 2026."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "18 nov 2026",
     "fondo": "Regione Toscana (FESR)",
     "titolo": "Contributi per l'internazionalizzazione delle imprese: il bando 2026",
     "scadenza": "18 dic 2026",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/contributi-per-l-internazionalizzazione-delle-imprese-il-bando-2026"
+    "link": "https://www.regione.toscana.it/-/contributi-per-l-internazionalizzazione-delle-imprese-il-bando-2026",
+    "sintesi": "Contributi per progetti di internazionalizzazione verso Paesi extra-UE, con priorità ai mercati emergenti e strategici. Selezione con procedura automatica a graduatoria.",
+    "destinatari": "Micro, piccole e medie imprese, professionisti, forme associative con personalità giuridica e forme associative senza personalità giuridica costituite da almeno tre imprese o professionisti.",
+    "dotazione": "7.490.079,22 € iniziali, integrabili fino a 15.099.012,74 €",
+    "presentazione": "Domanda telematica su Sistema Fondi Toscana (SFT), firmata digitalmente dal titolare o legale rappresentante, dalle 10:00 del 18 novembre alle 16:00 del 18 dicembre 2026."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "09 giu 2025",
     "fondo": "Regione Calabria (FESR)",
     "titolo": "FEERI - Fondo Efficienza Energetica e Rinnovabili per le Imprese",
     "scadenza": "30 dic 2026",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/",
+    "sintesi": "Fondo per investimenti in efficienza energetica (Linea A, Azione 2.1.2) e produzione di energia da fonti rinnovabili (Linea B, Azione 2.2.1), con finanziamento a tasso agevolato e contributo in conto capitale. Gestore: Fincalabra S.p.A.",
+    "destinatari": "Micro, piccole, medie e grandi imprese con sede operativa in Calabria.",
+    "dotazione": "45.000.000,00 € (30 milioni sull'Azione 2.1.2 e 15 milioni sull'Azione 2.2.1)",
+    "contributo": "Investimenti ammissibili tra 80.000 € e 3.000.000 €, coperti fino al 100% al netto IVA. Microimprese: fino al 65% a tasso agevolato e fino al 35% a contributo; PMI: fino al 70% e fino al 30%; grandi imprese: fino al 90% a tasso agevolato, senza contributo. Tasso fisso 1% annuo, ammortamento 96 mesi.",
+    "presentazione": "Domanda online firmata digitalmente dal legale rappresentante; sportello in ordine cronologico fino ad esaurimento delle risorse, con chiusura alle 16:00 del 30 dicembre 2026."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "20 lug 2026",
     "fondo": "Regione Toscana (FESR)",
     "titolo": "Produzioni artigianali e industriali: contributi per la registrazione IGP, anche in forma di voucher",
     "scadenza": "31 dic 2026",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/produzioni.artigianali-e-industriali-contributi-per-la-registrazione-igp-anche-in-forma-di-voucher"
+    "link": "https://www.regione.toscana.it/-/produzioni.artigianali-e-industriali-contributi-per-la-registrazione-igp-anche-in-forma-di-voucher",
+    "sintesi": "Contributi per sostenere la registrazione di Indicazioni Geografiche Protette (IGP) per produzioni artigianali e industriali legate al territorio toscano, ai sensi del Regolamento (UE) 2023/2411.",
+    "destinatari": "PMI, inclusi i professionisti, in forma aggregata, operanti nei settori ammissibili ai sensi della DGR 704/2025.",
+    "dotazione": "500.000 €, ripartiti su base mensile (200.000 €, 200.000 €, 100.000 €), con riporto dei residui fino al 31 dicembre 2026",
+    "contributo": "Contributo in conto capitale con intensità del 50%, erogabile anche come voucher.",
+    "presentazione": "Domanda telematica su Sistema Fondi Toscana (SFT), firmata digitalmente, dalle 10:00 del 20 luglio 2026 fino ad esaurimento delle risorse e comunque non oltre il 31 dicembre 2026."
   },
   {
     "apertura": "Aperto",
@@ -45,7 +65,8 @@
     "titolo": "ConImpresa - Apprendiamo @ lavoriamo in FVG: Formazione continua per le imprese",
     "scadenza": "31 dic 2026",
     "stato": "Aperto",
-    "link": "https://incentivi.regione.fvg.it/incentivi_dettaglio.aspx?ID=3412d587-ed1f-4851-a5ef-384818d1a656&GUID=3412d587-ed1f-4851-a5ef-384818d1a656&PreviewKey=qpvbm5kzumecv4hcps2km0pd&AltID=1401"
+    "link": "https://incentivi.regione.fvg.it/incentivi_dettaglio.aspx?ID=3412d587-ed1f-4851-a5ef-384818d1a656&GUID=3412d587-ed1f-4851-a5ef-384818d1a656&PreviewKey=qpvbm5kzumecv4hcps2km0pd&AltID=1401",
+    "sintesi": "Programma specifico 11/23 del PR FSE+ 2021-2027 per la formazione continua dei lavoratori delle imprese del Friuli Venezia Giulia, attuato dall'Associazione Temporanea \"AT Formare per Innovare\" nell'ambito di Apprendiamo @ Lavoriamo in FVG."
   },
   {
     "apertura": "Aperto",
@@ -53,47 +74,71 @@
     "titolo": "Competenze per la transizione industriale: Catalogo Formativo S4 - intervento a4.1.1",
     "scadenza": "31 dic 2026",
     "stato": "Aperto",
-    "link": "https://bandiformazione.regione.fvg.it/fop2011/Bandi/Dettaglio.aspx?Id=7301"
+    "link": "https://bandiformazione.regione.fvg.it/fop2011/Bandi/Dettaglio.aspx?Id=7301",
+    "sintesi": "Catalogo di prototipi formativi del PR FESR 2021-2027 (azione a4.1) per sviluppare le competenze legate alla transizione industriale nei cinque ambiti della Strategia regionale di specializzazione intelligente S4. Il sostegno è a fondo perduto."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "09 apr 2026",
     "fondo": "Regione Toscana (FSE+)",
     "titolo": "Contributi ai datori di lavoro per l'occupazione di tirocinanti under 35: il bando 2026",
     "scadenza": "10 gen 2027",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/contributi-ai-datori-di-lavoro-per-l-occupazione-di-tirocinanti-under-35-il-bando-2026"
+    "link": "https://www.regione.toscana.it/-/contributi-ai-datori-di-lavoro-per-l-occupazione-di-tirocinanti-under-35-il-bando-2026",
+    "sintesi": "Incentivi ai datori di lavoro privati che assumono, a tempo indeterminato o determinato di almeno 12 mesi, giovani under 35 che hanno svolto un tirocinio extracurriculare in Toscana. Gestione: ARTI, Servizi per il lavoro di Grosseto e Livorno.",
+    "destinatari": "Datori di lavoro privati (imprese, enti, associazioni, liberi professionisti), esclusi i datori di lavoro domestico. Destinatari dell'incentivo: giovani under 35 disoccupati o con tirocinio concluso da non più di 6 mesi.",
+    "dotazione": "1.000.000 € (PR FSE+ 2021-2027)",
+    "contributo": "Importi 2026: 9.188,49 € per tempo indeterminato full time; 4.594,24 € per tempo indeterminato part time di almeno il 50% o tempo determinato full time; 2.297,12 € per tempo determinato part time di almeno il 50%.",
+    "presentazione": "Domanda online con il Formulario FSE \"Aiuti alle imprese\", previa registrazione al Sistema Informativo FSE, entro le 23:59 del 10 gennaio 2027; assegnazione in ordine cronologico, con possibile chiusura anticipata per esaurimento fondi."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "22 set 2026",
     "fondo": "Regione Veneto (FESR)",
     "titolo": "Sostegno alla competitività del sistema commerciale e valorizzazione dei distretti del commercio (Azione 1.3.7)",
     "scadenza": "12 gen 2027",
     "stato": "Aperto",
-    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135"
+    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135",
+    "sintesi": "Contributi per progetti di rigenerazione urbana e ripresa economica nei Distretti del commercio (PR FESR 2021-2027, Azione 1.3.7), per investimenti nei settori commercio, somministrazione e servizi.",
+    "destinatari": "Partenariati di PMI secondo il modello dei Distretti del commercio; la domanda è presentata dal soggetto Promotore.",
+    "dotazione": "10.000.000,00 €",
+    "presentazione": "Esclusivamente per via telematica su Fondi.RVE, dalle 10:00 del 22 settembre 2026 alle 12:00 del 12 gennaio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "27 ott 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 02/2026 - Generalista UCS (II Finestra)",
     "scadenza": "15 gen 2027",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-generale/avviso-02-2026-generalista-ucs/"
+    "link": "https://www.fonarcom.it/strumenti/avviso-generale/avviso-02-2026-generalista-ucs/",
+    "sintesi": "Avviso generalista per il finanziamento di piani di formazione continua con rendicontazione a unità di costo standard. La seconda finestra è stata aperta su FARC Interattivo il 27 ottobre 2026.",
+    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "6.500.000,00 €",
+    "presentazione": "Invio telematico su FARC Interattivo. Seconda finestra: parere delle Parti Sociali entro le 16:00 del 26 novembre 2026; chiusura entro le 16:00 del 15 gennaio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "15 ott 2026",
     "fondo": "Regione Veneto (FESR)",
     "titolo": "Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A - Consolidamento di imprese esistenti (seconda edizione)",
     "scadenza": "19 gen 2027",
     "stato": "Aperto",
-    "link": "https://venetocoesione.regione.veneto.it/w/interventi-a-sostegno-delle-imprese-culturali-creative-e-dell-audiovisivo-sub-a-consolidamento-di-imprese-esistenti-seconda-edizione"
+    "link": "https://venetocoesione.regione.veneto.it/w/interventi-a-sostegno-delle-imprese-culturali-creative-e-dell-audiovisivo-sub-a-consolidamento-di-imprese-esistenti-seconda-edizione",
+    "sintesi": "Sostegno agli investimenti in beni e servizi per introdurre innovazioni di prodotto nelle imprese culturali, creative e dell'audiovisivo (Sub A, consolidamento di imprese esistenti).",
+    "destinatari": "PMI localizzate in Veneto e attive da almeno un anno nel settore culturale e creativo.",
+    "dotazione": "4.294.000,00 €",
+    "contributo": "Contributo a fondo perduto fino al 70% della spesa ammissibile.",
+    "presentazione": "Esclusivamente per via telematica su Fondi.RVE, dalle 10:00 del 15 ottobre 2026 alle 17:00 del 19 gennaio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "03 mar 2026",
     "fondo": "Fondir",
     "titolo": "Avviso 1/2026 - Comparto Creditizio-Finanziario, Assicurativo",
     "scadenza": "20 gen 2027",
     "stato": "Aperto",
-    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-12026-comparto-creditizio-finanziario-assicurativo"
+    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-12026-comparto-creditizio-finanziario-assicurativo",
+    "sintesi": "Interventi di formazione continua per i dirigenti delle imprese del comparto creditizio-finanziario e assicurativo aderenti a Fondir.",
+    "destinatari": "Aziende aderenti a Fondir del comparto creditizio-finanziario e assicurativo e i loro dirigenti.",
+    "dotazione": "12.060.892 €",
+    "contributo": "Massimale di 15.000 € per ciascun dirigente.",
+    "presentazione": "Piani formativi presentabili con scadenze mensili."
   },
   {
     "apertura": "Aperto",
@@ -101,71 +146,106 @@
     "titolo": "Avviso 3/2026 - Accesso alla Bacheca di iniziative di formazione continua per i dirigenti (Creditizio-Finanziario, Assicurativo)",
     "scadenza": "20 gen 2027",
     "stato": "Aperto",
-    "link": "https://www.fondir.it/index.php/fondo-trasparente/avvisi/avviso-32026-e-avviso-42026-richieste-iniziative-bacheca"
+    "link": "https://www.fondir.it/index.php/fondo-trasparente/avvisi/avviso-32026-e-avviso-42026-richieste-iniziative-bacheca",
+    "sintesi": "Bacheca di iniziative di alta formazione per i dirigenti (percorsi one to one, seminari, convegni, workshop, master), selezionate tra le proposte di università, enti di formazione e business school.",
+    "destinatari": "Aziende iscritte a Fondir del comparto creditizio-finanziario e assicurativo.",
+    "dotazione": "12.060.892 €",
+    "presentazione": "Scelta dell'iniziativa in Bacheca e richiesta di contributo online sulla Piattaforma UnicaFondir; avviso prorogato al 17 dicembre 2026."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "03 mar 2026",
     "fondo": "Fondir",
     "titolo": "Avviso Open Voucher 5/2026 - Settori Creditizio-Finanziario, Assicurativo",
     "scadenza": "20 gen 2027",
     "stato": "Aperto",
-    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-open-voucher-52026-settori-creditizio-finanziario-assicurativo"
+    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-open-voucher-52026-settori-creditizio-finanziario-assicurativo",
+    "sintesi": "Voucher per piani individuali di formazione dei dirigenti, con prenotazione delle risorse per corsi individuali.",
+    "destinatari": "Imprese o gruppi di imprese aderenti a Fondir dei settori creditizio-finanziario e assicurativo, per i propri dirigenti.",
+    "dotazione": "7.000.000 €",
+    "contributo": "Il plafond non può superare l'80% dei contributi versati al Fondo nel triennio 2022-2024; cofinanziamento obbligatorio, aiuti nel rispetto del Regolamento (UE) n. 651/2014.",
+    "presentazione": "Richiesta online sulla piattaforma UnicaFondir con firma digitale, dalle 10:00 del 3 marzo alle 17:00 del 17 dicembre 2026; attività da concludere entro 13 mesi dall'inoltro."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "12 ott 2026",
     "fondo": "Regione Emilia-Romagna (FESR)",
     "titolo": "Fondo Energia (Fondo Multiscopo - Priorità 2)",
     "scadenza": "28 gen 2027",
     "stato": "Aperto",
-    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia"
+    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia",
+    "sintesi": "Fondo regionale multiscopo di finanza agevolata per interventi di green economy: efficientamento energetico, autoproduzione da fonti rinnovabili, adeguamento sismico ed economia circolare.",
+    "destinatari": "Imprese di qualsiasi dimensione ed ESCo.",
+    "contributo": "Mutuo chirografario da 25.000 € a 1.000.000 €, fino al 100% del progetto (75% di provvista pubblica a tasso zero, 25% bancaria a Euribor 6 mesi più spread massimo del 4,99%), più un contributo a fondo perduto per le spese tecniche fino al 12,5% della quota pubblica.",
+    "presentazione": "Domanda online sulla piattaforma Fondo Energia, con invio definitivo dal 12 ottobre 2026 in ordine cronologico, entro le 12:00 del 28 gennaio 2027 salvo esaurimento anticipato delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "22 ott 2025",
     "fondo": "For.Te.",
     "titolo": "Avviso 2/25 - Politiche Attive",
     "scadenza": "26 feb 2027",
     "stato": "Aperto",
-    "link": "https://www.fondoforte.it/avviso-2-25/"
+    "link": "https://www.fondoforte.it/avviso-2-25/",
+    "sintesi": "Avviso For.Te. per piani di formazione legati alle politiche attive, con presentazione a sportello.",
+    "dotazione": "8.000.000,00 €",
+    "presentazione": "A sportello dal 22 ottobre 2025 al 26 febbraio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "02 dic 2026",
     "fondo": "Regione Emilia-Romagna (FESR)",
     "titolo": "Eureca 2021-2027 - Sostegno alla competitività, innovazione e sostenibilità ambientale delle imprese",
     "scadenza": "31 mar 2027",
     "stato": "Aperto",
-    "link": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/finanza/sostegno-agli-investimenti-innovativi-e-sostenibili-delle-imprese"
+    "link": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/finanza/sostegno-agli-investimenti-innovativi-e-sostenibili-delle-imprese",
+    "sintesi": "Sostegno agli investimenti delle PMI per competitività, innovazione, sostenibilità ambientale, digitalizzazione, crescita dimensionale e diversificazione produttiva, tramite finanziamenti bancari con contributo in conto interessi.",
+    "destinatari": "Micro, piccole e medie imprese con sede legale o unità locale in Emilia-Romagna.",
+    "contributo": "Contributo in conto interessi pari all'80% dei costi attualizzati più un contributo fisso di 10.000 €, fino a 150.000 € per beneficiario. Investimento minimo 150.000 €; finanziamento tra 100.000 € e 1.400.000 €.",
+    "presentazione": "Esclusivamente via PEC alla capogruppo ATI Eureca (Artigiancredito), dalle 11:00 del 2 dicembre 2026 alle 13:00 del 31 marzo 2027, salvo chiusura anticipata per esaurimento risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 03/2026 - Neoassunti",
     "scadenza": "28 mag 2027",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-03-2026-neoassunti/"
+    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-03-2026-neoassunti/",
+    "sintesi": "Avviso a sportello per la formazione continua dei neoassunti.",
+    "destinatari": "Neoassunti di imprese aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "500.000,00 €",
+    "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 04/2026 - Voucher Azienda",
     "scadenza": "28 mag 2027",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-04-2026-voucher-azienda/"
+    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-04-2026-voucher-azienda/",
+    "sintesi": "Voucher a sportello per la formazione continua dei dipendenti.",
+    "destinatari": "Dipendenti di imprese aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "800.000,00 €",
+    "presentazione": "Sportello su FARC: invio alle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 05/2026 - Studi Professionali",
     "scadenza": "28 mag 2027",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-per-studi-professionali/avviso-05-2026-studi-professionali/"
+    "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-per-studi-professionali/avviso-05-2026-studi-professionali/",
+    "sintesi": "Avviso a sportello per la formazione continua negli studi professionali.",
+    "destinatari": "Studi professionali, società tra professionisti e centri elaborazione dati aderenti a FonARCom, su tutto il territorio nazionale.",
+    "dotazione": "1.000.000,00 €",
+    "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 06/2026 - Voucher Dirigenti",
     "scadenza": "28 mag 2027",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-06-2026-voucher-dirigenti/"
+    "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-06-2026-voucher-dirigenti/",
+    "sintesi": "Voucher per la formazione continua dei dirigenti, a sportello fino ad esaurimento delle risorse.",
+    "dotazione": "500.000,00 €",
+    "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
   },
   {
     "apertura": "Aperto",
@@ -173,31 +253,48 @@
     "titolo": "Sicurezza e salute nei luoghi di lavoro, il bando 2026 per il finanziamento della formazione aggiuntiva",
     "scadenza": "30 giu 2027",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/sicurezza-e-salute-nei-luoghi-di-lavoro-il-bando-2026-per-il-finanziamento-della-formazione-aggiuntiva"
+    "link": "https://www.regione.toscana.it/-/sicurezza-e-salute-nei-luoghi-di-lavoro-il-bando-2026-per-il-finanziamento-della-formazione-aggiuntiva",
+    "sintesi": "Finanziamento di formazione aggiuntiva in materia di sicurezza e salute nei luoghi di lavoro, integrativa rispetto a quella obbligatoria per legge; non è ammessa la formazione generale.",
+    "destinatari": "Proponenti: agenzie formative, da sole o in partenariato con imprese, ATI/ATS, reti e consorzi. Destinatari: lavoratrici e lavoratori (anche in ammortizzatori sociali), titolari, amministratori, soci di cooperativa e coadiuvanti familiari; massimo 25 per edizione.",
+    "dotazione": "2.000.000 €",
+    "contributo": "Contributo pubblico per progetto tra 15.000 € e 120.000 €.",
+    "presentazione": "Procedura online a sportello fino alle 12:00 del 30 giugno 2027, salvo esaurimento anticipato delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "05 nov 2026",
     "fondo": "Regione Toscana (FSE+)",
     "titolo": "Conciliazione vita-lavoro, contributi per piani di welfare aziendale: il bando 2026-2027",
     "scadenza": "30 ott 2027",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/conciliazione-vita-lavoro-contributi-per-piani-di-welfare-aziendale-il-bando-2026-2027"
+    "link": "https://www.regione.toscana.it/-/conciliazione-vita-lavoro-contributi-per-piani-di-welfare-aziendale-il-bando-2026-2027",
+    "sintesi": "Contributi a fondo perduto ai datori di lavoro che adottano piani di welfare aziendale per la conciliazione tra tempi di vita e di lavoro e la condivisione delle responsabilità di cura.",
+    "destinatari": "Datori di lavoro con sede in Toscana e almeno un dipendente, inclusi liberi professionisti. Destinatari delle misure: lavoratrici e lavoratori dipendenti, soci di cooperativa e collaboratori.",
+    "dotazione": "4.750.000 € (PR FSE+ 2021-2027)",
+    "contributo": "Fino a 25.000 € per beneficiari fino a 20 ULA; oltre, 800 € in più per ogni ULA aggiuntiva, fino a 100.000 €.",
+    "presentazione": "Formulario FSE online, previa registrazione al Sistema Informativo FSE (CNS, SPID o CIE); sportello fino alle 12:00 del 30 ottobre 2027 o fino ad esaurimento delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "01 ott 2025",
     "fondo": "Regione Toscana (FSE+)",
     "titolo": "Avviso pubblico 2025 per la formazione del Catalogo dell'offerta formativa \"just in time\"",
     "scadenza": "31 dic 2027",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/avviso-pubblico-2025-per-la-formazione-del-catalogo-dell-offerta-formativa-just-in-time-"
+    "link": "https://www.regione.toscana.it/-/avviso-pubblico-2025-per-la-formazione-del-catalogo-dell-offerta-formativa-just-in-time-",
+    "sintesi": "Selezione degli enti formativi da inserire nel Catalogo dell'offerta formativa just in time, utilizzabile attraverso voucher formativi; il Catalogo è aggiornato ogni mese.",
+    "destinatari": "Enti formativi in possesso dei requisiti previsti dall'avviso.",
+    "presentazione": "Domanda online con il formulario \"Catalogo dell'offerta formativa just in time\" su servizi.toscana.it, soggetta a bollo; scadenze mensili l'ultimo giorno di ogni mese, fino al 31 dicembre 2027."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "23 nov 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 08/2026 - SDI QUADRO",
     "scadenza": "22 nov 2029",
     "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-per-sistemi-di-imprese/avviso-08-2026-sdi-quadro/"
+    "link": "https://www.fonarcom.it/strumenti/avviso-per-sistemi-di-imprese/avviso-08-2026-sdi-quadro/",
+    "sintesi": "Piani quadro di formazione continua presentati tramite i Sistemi di Imprese accreditati dal Fondo. L'accreditamento dei percorsi formativi su FARC è aperto dal 16 novembre 2026, la presentazione dei Piani Quadro dal 23 novembre 2026.",
+    "destinatari": "Aziende aderenti a FonARCom e a un Sistema di Imprese accreditato dal Fondo, su tutto il territorio nazionale.",
+    "dotazione": "14.000.000,00 €",
+    "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 22 ottobre 2029; chiusura entro le 16:00 del 22 novembre 2029."
   },
   {
     "apertura": "Aperto",
@@ -205,7 +302,12 @@
     "titolo": "Fondo Veneto Energia \"Sezione efficientamento energetico imprese\" - Agevolazione a sostegno di progetti di efficientamento energetico",
     "scadenza": "31 dic 2029",
     "stato": "Aperto",
-    "link": "https://venetocoesione.regione.veneto.it/w/fondo-veneto-energia-sezione-efficientamento-energetico-imprese-agevolazione-a-sostegno-di-progetti-di-efficientamento-energetico"
+    "link": "https://venetocoesione.regione.veneto.it/w/fondo-veneto-energia-sezione-efficientamento-energetico-imprese-agevolazione-a-sostegno-di-progetti-di-efficientamento-energetico",
+    "sintesi": "Finanziamento di progetti di efficientamento energetico del ciclo produttivo e degli immobili aziendali, inclusi impianti a fonti rinnovabili per autoconsumo.",
+    "destinatari": "Imprese e professionisti o lavoratori autonomi con sede operativa (o domicilio fiscale, per i professionisti) in Veneto.",
+    "dotazione": "31.000.000,00 €",
+    "contributo": "Finanziamento agevolato fino al 100% dell'investimento, con una quota di sovvenzione a fondo perduto pari al 20% dell'investimento ammissibile.",
+    "presentazione": "Solo online tramite l'applicativo Finanza 3000, entro 30 giorni dalla sottoscrizione; scadenza della misura 31 dicembre 2029."
   },
   {
     "apertura": "Aperto",
@@ -213,7 +315,10 @@
     "titolo": "Fondo Veneto Ricerca, Sviluppo e Innovazione - Sezione Innovazione nelle PMI",
     "scadenza": "31 dic 2029",
     "stato": "Aperto",
-    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273"
+    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273",
+    "sintesi": "Sezione Innovazione nelle PMI del Fondo Veneto Ricerca, Sviluppo e Innovazione (PR FESR 2021-2027), con due linee: progetti di ricerca e sviluppo (Linea A) e innovazione dei processi e dell'organizzazione (Linea B).",
+    "destinatari": "Imprese.",
+    "presentazione": "Scadenza 31 dicembre 2029; specifiche e modulistica presso Veneto Sviluppo, informazioni presso Veneto Innovazione S.p.A."
   },
   {
     "apertura": "Aperto",
@@ -221,7 +326,12 @@
     "titolo": "Fondo Veneto Competitività - Sezione Start up",
     "scadenza": "31 dic 2029",
     "stato": "Aperto",
-    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267"
+    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267",
+    "sintesi": "Sezione Start up del Fondo Veneto Competitività: sostegno a investimenti per l'autoimprenditorialità e il consolidamento di nuove imprese in manifatturiero, servizi e commercio, legati a innovazione, digitalizzazione e sviluppo sostenibile.",
+    "destinatari": "Imprese.",
+    "dotazione": "14.000.000,00 €",
+    "contributo": "Prestito a tasso zero, non garantito, fino al 100% delle spese di investimento, parzialmente convertibile in sovvenzione a fondo perduto fino al 40%.",
+    "presentazione": "Scadenza 31 dicembre 2029; modalità indicate nelle Disposizioni operative e sul sito di Veneto Innovazione."
   },
   {
     "apertura": "Aperto",
@@ -229,55 +339,86 @@
     "titolo": "Avviso 1/26 - Catalogo Nazionale di Formazione Continua (C.N.F.C.)",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://www.fondoforte.it/catalogo-c-n-f-c-invito-1-26-e-avviso-1-26/"
+    "link": "https://www.fondoforte.it/catalogo-c-n-f-c-invito-1-26-e-avviso-1-26/",
+    "sintesi": "Catalogo Nazionale di Formazione Continua di For.Te., comprensivo dei servizi di individuazione e validazione delle competenze previsti dal DM 115 del 9 luglio 2024.",
+    "dotazione": "76.236.000,00 €"
   },
   {
-    "apertura": "Aperto",
+    "apertura": "08 gen 2026",
     "fondo": "Fondoprofessioni",
     "titolo": "Avviso 02/26 - Training voucher Fondoprofessioni",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://www.fondoprofessioni.it/avvisi/training-voucher-fondoprofessioni-2026/"
+    "link": "https://www.fondoprofessioni.it/avvisi/training-voucher-fondoprofessioni-2026/",
+    "sintesi": "Training voucher di Fondoprofessioni: rimborso allo studio o all'azienda della quota di partecipazione ai corsi disponibili a catalogo.",
+    "destinatari": "Studi e aziende aderenti a Fondoprofessioni, registrati sulla piattaforma; piani presentati e rendicontati dagli enti attuatori titolari di cataloghi accreditati.",
+    "dotazione": "2.500.000 € (dopo l'incremento di 500.000 € deliberato il 21 ottobre 2026)",
+    "presentazione": "Domanda sulla piattaforma informatica di Fondoprofessioni, secondo la Guida Operativa Ente Proponente, fino ad esaurimento delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "29 giu 2026",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "IN.TUR – Incentivi all'occupazione alle imprese che operano nella filiera turistica",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/in-tur-incentivi-alloccupazione-alle-imprese-che-operano-nella-filiera-turistica/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/in-tur-incentivi-alloccupazione-alle-imprese-che-operano-nella-filiera-turistica/",
+    "sintesi": "Incentivi all'occupazione per l'assunzione, a tempo determinato di almeno tre mesi o indeterminato, di lavoratori disoccupati svantaggiati, molto svantaggiati e con disabilità nella filiera turistica (PR Calabria FSE+, Azione 4.a.1).",
+    "destinatari": "Imprese dei settori elencati nell'Allegato 3 dell'avviso; destinatari dell'incentivo i lavoratori svantaggiati, molto svantaggiati e con disabilità con DID.",
+    "dotazione": "4.500.000,00 €",
+    "contributo": "Contributo in conto capitale pari al 50% dei costi ammissibili per lavoratori svantaggiati o molto svantaggiati e al 75% per lavoratori con disabilità (art. 32 e 33 GBER o de minimis).",
+    "presentazione": "Solo online sulla piattaforma di Fincalabra (bandifincalabra.it), a sportello in ordine cronologico fino ad esaurimento delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "10 apr 2025",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "Transformer Calabria",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/trasformer-calabria/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/trasformer-calabria/",
+    "sintesi": "Incentivi per trasformare o stabilizzare a tempo indeterminato contratti a termine o precari e per finanziare la formazione del personale stabilizzato. Gestore: Fincalabra S.p.A.",
+    "destinatari": "Datori di lavoro e imprese private di tutti i settori, con alcune esclusioni (pesca, acquacoltura, produzione agricola primaria, attività legate all'export); lavoratori residenti o domiciliati in Calabria.",
+    "dotazione": "30.000.000,00 €",
+    "contributo": "8.500 € per trasformazione full time (10.600 € per lavoratori svantaggiati o con disabilità), 4.250 € per part time (5.300 €); formazione a 21 €/ora fino a 8.370 € per dipendente; massimo 10 lavoratori per impresa.",
+    "presentazione": "Domanda telematica sulla piattaforma dedicata, a sportello in ordine cronologico; riaperto dal 1° luglio 2025 fino ad esaurimento delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "31 lug 2024",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "Dunamis Calabria - Incentivi all'occupazione alle imprese per nuove assunzioni",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/dunamis-calabria-incentivi-alloccupazione-alle-imprese-per-nuove-assunzioni/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/dunamis-calabria-incentivi-alloccupazione-alle-imprese-per-nuove-assunzioni/",
+    "sintesi": "Incentivi all'assunzione a tempo indeterminato di lavoratori disoccupati svantaggiati, molto svantaggiati e con disabilità residenti o domiciliati in Calabria, con incremento netto dell'organico.",
+    "destinatari": "Imprese di tutti i settori, con le esclusioni previste dai regolamenti UE.",
+    "dotazione": "35.000.000 € (20 milioni sull'Azione 4.a.1 e 15 milioni sull'Azione 4.aa.1, utilizzabile anche per giovani fino a 35 anni)",
+    "contributo": "50% dei costi salariali ammissibili per lavoratori svantaggiati e 75% per lavoratori con disabilità, calcolati su 12 o 24 mesi a seconda della categoria.",
+    "presentazione": "Solo online sulla piattaforma di Fincalabra, a sportello in ordine cronologico fino ad esaurimento delle risorse."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "16 apr 2025",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "FUSESE - Fund for Self Employment and Self Entrepreneurship",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/fusese-fund-for-self-employment-and-self-entrepreneurship/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/fusese-fund-for-self-employment-and-self-entrepreneurship/",
+    "sintesi": "Microcredito e sovvenzione a fondo perduto, con tutoraggio e mentoring per 24 mesi, per l'avvio di attività imprenditoriali da parte di disoccupati e persone con maggiori difficoltà di inserimento lavorativo.",
+    "destinatari": "Lavoratori svantaggiati e molto svantaggiati disoccupati; titolari di partita IVA, ditte individuali, società di persone o imprese non ancora costituite con sede operativa in Calabria.",
+    "dotazione": "42.782.120,00 €",
+    "contributo": "Fino al 100% dell'investimento, metà prestito e metà sovvenzione: massimo 78.000 € per lavoro autonomo e ditte individuali, 148.000 € per società di persone; tutoraggio fino a 2.000 €.",
+    "presentazione": "Domanda online su bandifincalabra.it, a sportello in ordine cronologico."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "05 mar 2025",
     "fondo": "Regione Calabria (FESR)",
     "titolo": "Avviso Pubblico per il Sostegno all'Accoglienza Turistica di Qualità in Calabria (Linea 2 - strutture extralberghiere)",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-il-sostegno-allaccoglienza-turistica-di-qualita-in-calabria/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-il-sostegno-allaccoglienza-turistica-di-qualita-in-calabria/",
+    "sintesi": "Linea 2: contributi per riqualificare, ampliare, ammodernare, ristrutturare o realizzare strutture ricettive extralberghiere classificate almeno \"3 sorrisi\" (L.R. 34/2018). Lo sportello della Linea 1 è chiuso.",
+    "destinatari": "Micro, piccole e medie imprese.",
+    "dotazione": "10.000.000,00 € (Linea 2)",
+    "contributo": "Agevolazione in conto capitale su un costo ammissibile tra 50.000 € e 250.000 €.",
+    "presentazione": "Piattaforma informatica con firma digitale del legale rappresentante, a sportello in ordine cronologico fino ad esaurimento delle risorse."
   },
   {
     "apertura": "Aperto",
@@ -285,23 +426,34 @@
     "titolo": "Avviso Pubblico \"Per l'emersione e qualificazione della ricettività delle seconde case\"",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-lemersione-e-qualificazione-della-ricettivita-delle-seconde-case/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-lemersione-e-qualificazione-della-ricettivita-delle-seconde-case/",
+    "sintesi": "Contributi per l'emersione e la qualificazione della ricettività extralberghiera nelle seconde case. Organismo intermedio: Fincalabra S.p.A.",
+    "destinatari": "Micro, piccole e medie imprese che gestiscono strutture extralberghiere (L.R. 34/2018), associate in ATS di almeno tre soggetti.",
+    "dotazione": "3.500.000,00 €",
+    "presentazione": "Piattaforma informatica, a sportello in ordine cronologico fino ad esaurimento delle risorse; una sola domanda per impresa, punteggio minimo 60 punti."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "11 mag 2026",
     "fondo": "Regione Toscana (FESR)",
     "titolo": "Bando 1.3.2 - Sostegno alle PMI (BEI) - ed. 2026",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://www.sviluppo.toscana.it/bando/bando-1-3-2-sostegno-alle-pmi-bei-ed-2026/"
+    "link": "https://www.sviluppo.toscana.it/bando/bando-1-3-2-sostegno-alle-pmi-bei-ed-2026/",
+    "sintesi": "Sovvenzioni a fondo perduto per abbattere interessi e costi di garanzia sui finanziamenti bancari della linea di credito \"Regione Toscana EU Blending 2023-0118\" della BEI, a sostegno degli investimenti produttivi.",
+    "destinatari": "Micro, piccole e medie imprese e liberi professionisti, con le esclusioni di settore previste.",
+    "dotazione": "1.706.276,00 €",
+    "presentazione": "Esclusivamente online su Sistema Fondi Toscana (SFT), a sportello dalle 10:00 dell'11 maggio 2026."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "11 mag 2026",
     "fondo": "Regione Toscana (FESR)",
     "titolo": "Bando 2026 Pmi: sovvenzioni per abbattere interessi e commissioni di garanzia su finanziamenti fino 50 mila euro",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/bando-2026-pmi-sovvenzioni-per-abbattere-interessi-e-commissioni-di-garanzia-su-finanziamenti-fino-50-mila-euro"
+    "link": "https://www.regione.toscana.it/-/bando-2026-pmi-sovvenzioni-per-abbattere-interessi-e-commissioni-di-garanzia-su-finanziamenti-fino-50-mila-euro",
+    "sintesi": "Sovvenzioni a fondo perduto in conto interessi e in conto commissione di garanzia su finanziamenti fino a 50.000 € concessi alle PMI toscane.",
+    "destinatari": "Linea A1: micro e piccole imprese giovanili, femminili o con ammortizzatori sociali, inclusi i professionisti, costituite da non più di 36 mesi. Linea A2: PMI costituite da non più di 36 mesi che hanno rilevato uno stabilimento chiuso. Linea B: micro, piccole e medie imprese.",
+    "presentazione": "Esclusivamente online con identità digitale, soggetta a bollo; a sportello in ordine di presentazione fino ad esaurimento delle risorse."
   },
   {
     "apertura": "Aperto",
@@ -309,31 +461,45 @@
     "titolo": "Contributi a copertura di spese di emissione obbligazioni, titoli di debito e commissioni di garanzia",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/contributi-a-copertura-di-spese-di-emissione-obbligazioni-titoli-di-debito-e-commissioni-di-garanzia"
+    "link": "https://www.regione.toscana.it/-/contributi-a-copertura-di-spese-di-emissione-obbligazioni-titoli-di-debito-e-commissioni-di-garanzia",
+    "sintesi": "Sovvenzioni a fondo perduto alle PMI a copertura delle spese di emissione di obbligazioni e titoli di debito e delle relative commissioni di garanzia (decreto dirigenziale 1246 del 23 gennaio 2026)."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "27 apr 2026",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "Oikos Calabria",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/oikos-calabria/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/oikos-calabria/",
+    "sintesi": "Percorsi di formazione per qualifiche professionali dell'edilizia inserite nel Repertorio regionale, seguiti dall'inserimento lavorativo (PR Calabria FSE+, Azione 4.a.1).",
+    "destinatari": "Proponenti: enti bilaterali dell'edilizia e dell'artigianato edile accreditati, anche associati con organismi di formazione, università o ITS, con almeno un'impresa partner. Destinatari: persone disoccupate, inoccupate o inattive residenti o domiciliate in Calabria.",
+    "dotazione": "2.200.000,00 €",
+    "contributo": "Fino a 300.000 € per beneficiario; indennità di frequenza di 5 € lordi/ora; costi indiretti al 7% dei costi diretti.",
+    "presentazione": "Domande fino ad esaurimento delle risorse, con termini sospesi dal 1° al 31 agosto."
   },
   {
-    "apertura": "Aperto",
+    "apertura": "31 gen 2025",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "Contributi alle PMI per la Certificazione della parità di genere",
     "scadenza": "fino esaurimento risorse",
     "stato": "Aperto",
-    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-la-concessione-di-contributi-alle-pmi-per-la-certificazione-della-parita-di-genere/"
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-la-concessione-di-contributi-alle-pmi-per-la-certificazione-della-parita-di-genere/",
+    "sintesi": "Contributi a fondo perduto, in de minimis, per le attività preparatorie e per il conseguimento della certificazione della parità di genere UNI/PdR 125:2022. Gestore: Fincalabra S.p.A.",
+    "destinatari": "PMI con almeno un dipendente e sede operativa in Calabria, non già certificate.",
+    "dotazione": "3.000.000,00 €",
+    "contributo": "100% delle spese ammissibili. Linea 1 (consulenza): da 2.200 € a 7.500 €; Linea 2 (certificazione): da 2.400 € a 9.600 €, secondo il numero di dipendenti.",
+    "presentazione": "Solo online sulla piattaforma di Fincalabra, a sportello in ordine cronologico; chiusura da definire con successivo provvedimento."
   },
   {
     "apertura": "01 dic 2026",
     "fondo": "Fondimpresa",
     "titolo": "Avviso 4/2026 - Competenze Avanzate e Sicurezza Obbligatoria (presentazione dei Piani formativi)",
     "scadenza": "22 dic 2026",
-    "stato": "In apertura",
-    "link": "https://www.fondimpresa.it/i-canali-di-finanziamento/conto-di-sistema/avviso-4-2026-competenze-avanzate-e-sicurezza"
+    "stato": "Aperto",
+    "link": "https://www.fondimpresa.it/i-canali-di-finanziamento/conto-di-sistema/avviso-4-2026-competenze-avanzate-e-sicurezza",
+    "sintesi": "Avviso sperimentale per piani formativi condivisi sulle competenze avanzate e sulla sicurezza obbligatoria. Si articola in due fasi: qualificazione dei cataloghi formativi e presentazione dei piani.",
+    "destinatari": "Imprese aderenti a Fondimpresa.",
+    "dotazione": "30.000.000 €"
   },
   {
     "apertura": "15 dic 2026",
@@ -341,7 +507,11 @@
     "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
     "scadenza": "24 mar 2027",
     "stato": "In apertura",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/"
+    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/",
+    "sintesi": "Avviso tematico Diginnova Agile per il finanziamento della formazione continua, a sportello su due finestre. La presentazione su FARC Interattivo apre alle 9:00 del 15 dicembre 2026.",
+    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "10.000.000,00 €",
+    "presentazione": "Prima finestra: parere delle Parti Sociali entro le 16:00 del 22 febbraio 2027, chiusura entro le 16:00 del 24 marzo 2027. Seconda finestra: 23 aprile e 28 maggio 2027."
   },
   {
     "apertura": "27 gen 2027",
@@ -349,6 +519,10 @@
     "titolo": "Sostegno degli investimenti nel settore del turismo - Anno 2026",
     "scadenza": "16 feb 2027",
     "stato": "In apertura",
-    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026"
+    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026",
+    "sintesi": "Contributi a fondo perduto per la diversificazione e la destagionalizzazione dell'offerta turistica e per la competitività e la sostenibilità delle imprese ricettive.",
+    "destinatari": "Soggetti privati che gestiscono o possiedono strutture alberghiere e all'aria aperta; per CAV e affittacamere gestiti in forma imprenditoriale, solo PMI titolari, gestori e proprietarie degli immobili.",
+    "contributo": "40% della spesa ammessa, con eventuali premialità; massimo 250.000 € per strutture alberghiere e all'aria aperta, 40.000 € per CAV e affittacamere.",
+    "presentazione": "Su Sfinge 2020 (compilazione dal 14 gennaio 2027), invio dalle 10:00 del 27 gennaio alle 13:00 del 16 febbraio 2027; chiusura automatica a 270 domande per alberghi e aria aperta e a 30 per CAV e affittacamere."
   }
 ]
