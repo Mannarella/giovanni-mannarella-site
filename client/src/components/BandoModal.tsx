@@ -1,7 +1,7 @@
-import { useEffect } from "react";
-import { X, Download, ExternalLink, MessageCircle } from "lucide-react";
+import { useEffect, useState } from "react";
+import { X, Download, ExternalLink, MessageCircle, Link2, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Bando, aperturaLabel, scadenzaLabel, extractTipologia, openInSizedWindow } from "@/lib/bandi";
+import { Bando, aperturaLabel, scadenzaLabel, extractTipologia, openInSizedWindow, bandoUrl } from "@/lib/bandi";
 
 interface Props {
   bando: Bando | null;
@@ -37,6 +37,22 @@ function dati(bando: Bando): { label: string; value: string }[] {
 }
 
 export default function BandoModal({ bando, onClose, onContact }: Props) {
+  const [copiato, setCopiato] = useState(false);
+
+  useEffect(() => setCopiato(false), [bando]);
+
+  const handleCopyLink = async () => {
+    if (!bando) return;
+    const url = bandoUrl(bando);
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      window.prompt("Copia il link della scheda:", url);
+    }
+    setCopiato(true);
+    setTimeout(() => setCopiato(false), 2000);
+  };
+
   // Chiudi con ESC
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
@@ -102,7 +118,7 @@ export default function BandoModal({ bando, onClose, onContact }: Props) {
   <h1>${escapeHtml(bando.titolo)}</h1>
   <table>${righe}</table>
   ${blocchi}
-  <p class="link"><strong>Pagina ufficiale:</strong> ${escapeHtml(bando.link)}</p>
+  <p class="link"><strong>Pagina ufficiale:</strong> ${escapeHtml(bando.link)}<br><strong>Scheda online:</strong> ${escapeHtml(bandoUrl(bando))}</p>
   <footer>
     Scheda informativa a cura di Giovanni Mannarella – Progettazione e consulenza sulla formazione finanziata.
     Fanno fede l'avviso e la documentazione pubblicati dall'ente. Per informazioni: info@mannarella.com – ${origin.replace(/^https?:\/\//, "")}
@@ -126,6 +142,14 @@ export default function BandoModal({ bando, onClose, onContact }: Props) {
         <div className="flex items-center justify-between gap-4 px-6 py-4 border-b border-border bg-card shrink-0">
           <img src="/images/logo.png" alt="Giovanni Mannarella" className="h-11 w-auto" />
           <div className="flex items-center gap-1">
+            <button
+              onClick={handleCopyLink}
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-foreground/70 hover:text-foreground hover:bg-muted font-medium transition-colors"
+              title="Copia il link di questa scheda"
+            >
+              {copiato ? <Check className="w-4 h-4 text-primary" /> : <Link2 className="w-4 h-4" />}
+              <span className="hidden sm:inline">{copiato ? "Link copiato" : "Copia link"}</span>
+            </button>
             <button
               onClick={handleDownloadPdf}
               className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-foreground/70 hover:text-foreground hover:bg-muted font-medium transition-colors"

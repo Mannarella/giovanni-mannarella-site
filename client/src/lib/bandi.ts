@@ -151,3 +151,24 @@ export function scadenzaLabel(bando: Bando): string {
     ? data.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })
     : bando.scadenza;
 }
+
+/**
+ * Identificativo leggibile del bando per i link diretti alla scheda:
+ * /opportunita?bando=<slug>
+ */
+export function bandoSlug(bando: Bando): string {
+  return `${bando.fondo} ${bando.titolo}`
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 90)
+    .replace(/-+$/g, "");
+}
+
+/** Indirizzo pubblico della scheda del bando */
+export function bandoUrl(bando: Bando): string {
+  return `${window.location.origin}/opportunita?bando=${bandoSlug(bando)}`;
+}

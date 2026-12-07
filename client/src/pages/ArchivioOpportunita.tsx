@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useAntiBot } from "@/lib/antibot";
-import { Bando, extractRegione, extractTipologia } from "@/lib/bandi";
+import { Bando, extractRegione, extractTipologia, bandoSlug } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -125,6 +125,12 @@ export default function ArchivioOpportunita() {
       .then((data) => {
         setBandi(data);
         setLoading(false);
+        // Link diretto alla scheda: /opportunita?bando=<slug>
+        const slug = new URLSearchParams(window.location.search).get("bando");
+        if (slug) {
+          const found = data.find((b: Bando) => bandoSlug(b) === slug);
+          if (found) setSchedaBando(found);
+        }
       })
       .catch(() => {
         setBandi([]);
@@ -205,6 +211,16 @@ export default function ArchivioOpportunita() {
     }
   };
 
+  const apriScheda = (bando: Bando) => {
+    setSchedaBando(bando);
+    window.history.replaceState(null, "", `/opportunita?bando=${bandoSlug(bando)}`);
+  };
+
+  const chiudiScheda = () => {
+    setSchedaBando(null);
+    window.history.replaceState(null, "", "/opportunita");
+  };
+
   const resetFilters = () => {
     setSelectedRegione("Tutti");
     setSelectedTipologia("Tutti");
@@ -216,9 +232,9 @@ export default function ArchivioOpportunita() {
       {/* Scheda riepilogativa bando */}
       <BandoModal
         bando={schedaBando}
-        onClose={() => setSchedaBando(null)}
+        onClose={chiudiScheda}
         onContact={(b) => {
-          setSchedaBando(null);
+          chiudiScheda();
           setContactModal(b);
         }}
       />
@@ -511,7 +527,7 @@ export default function ArchivioOpportunita() {
                       <td className="py-4 px-4">
                         <button
                           type="button"
-                          onClick={() => setSchedaBando(bando)}
+                          onClick={() => apriScheda(bando)}
                           className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors font-semibold cursor-pointer"
                         >
                           <span>Vedi</span>
