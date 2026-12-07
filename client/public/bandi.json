@@ -97,14 +97,6 @@
   },
   {
     "apertura": "Aperto",
-    "fondo": "Regione Toscana (FSE+)",
-    "titolo": "Finanziamento di percorsi formativi per Operatrice e Operatore Forestale",
-    "scadenza": "15 gen 2027",
-    "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/finanziamento-di-percorsi-formativi-per-operatrice-e-operatore-forestale"
-  },
-  {
-    "apertura": "Aperto",
     "fondo": "Regione Veneto (FESR)",
     "titolo": "Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A - Consolidamento di imprese esistenti (seconda edizione)",
     "scadenza": "19 gen 2027",
@@ -145,19 +137,19 @@
   },
   {
     "apertura": "Aperto",
-    "fondo": "Regione Emilia-Romagna (FESR)",
-    "titolo": "Fondo Starter (Fondo Multiscopo - Priorità 1)",
-    "scadenza": "28 gen 2027",
-    "stato": "Aperto",
-    "link": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-starter"
-  },
-  {
-    "apertura": "Aperto",
     "fondo": "For.Te.",
     "titolo": "Avviso 2/25 - Politiche Attive",
     "scadenza": "26 feb 2027",
     "stato": "Aperto",
     "link": "https://www.fondoforte.it/avviso-2-25/"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Emilia-Romagna (FESR)",
+    "titolo": "Eureca 2021-2027 - Sostegno alla competitività, innovazione e sostenibilità ambientale delle imprese",
+    "scadenza": "31 mar 2027",
+    "stato": "Aperto",
+    "link": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/finanza/sostegno-agli-investimenti-innovativi-e-sostenibili-delle-imprese"
   },
   {
     "apertura": "Aperto",
@@ -238,6 +230,14 @@
     "scadenza": "31 dic 2029",
     "stato": "Aperto",
     "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273"
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Veneto (FESR)",
+    "titolo": "Fondo Veneto Competitività - Sezione Start up",
+    "scadenza": "31 dic 2029",
+    "stato": "Aperto",
+    "link": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267"
   },
   {
     "apertura": "Aperto",
@@ -336,6 +336,14 @@
     "link": "https://calabriaeuropa.regione.calabria.it/bando/oikos-calabria/"
   },
   {
+    "apertura": "Aperto",
+    "fondo": "Regione Calabria (FSE+)",
+    "titolo": "Contributi alle PMI per la Certificazione della parità di genere",
+    "scadenza": "fino esaurimento risorse",
+    "stato": "Aperto",
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/avviso-pubblico-per-la-concessione-di-contributi-alle-pmi-per-la-certificazione-della-parita-di-genere/"
+  },
+  {
     "apertura": "01 dic 2026",
     "fondo": "Fondimpresa",
     "titolo": "Avviso 4/2026 - Competenze Avanzate e Sicurezza Obbligatoria (presentazione dei Piani formativi)",
@@ -344,17 +352,9 @@
     "link": "https://www.fondimpresa.it/i-canali-di-finanziamento/conto-di-sistema/avviso-4-2026-competenze-avanzate-e-sicurezza"
   },
   {
-    "apertura": "02 dic 2026",
-    "fondo": "Regione Emilia-Romagna (FESR)",
-    "titolo": "Eureca 2021-2027 - Sostegno alla competitività, innovazione e sostenibilità ambientale delle imprese",
-    "scadenza": "31 mar 2027",
-    "stato": "In apertura",
-    "link": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/finanza/sostegno-agli-investimenti-innovativi-e-sostenibili-delle-imprese"
-  },
-  {
     "apertura": "15 dic 2026",
     "fondo": "FonARCom",
-    "titolo": "Avviso 07/2026 - Diginnova Agile",
+    "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
     "scadenza": "24 mar 2027",
     "stato": "In apertura",
     "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/"
