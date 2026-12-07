@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { X, Download, ExternalLink, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Bando, extractRegione, extractTipologia, openInSizedWindow } from "@/lib/bandi";
+import { Bando, aperturaLabel, scadenzaLabel, extractTipologia, openInSizedWindow } from "@/lib/bandi";
 
 interface Props {
   bando: Bando | null;
@@ -31,10 +31,8 @@ function dati(bando: Bando): { label: string; value: string }[] {
   return [
     { label: "Ente / Fondo", value: bando.fondo },
     { label: "Tipologia", value: extractTipologia(bando) },
-    { label: "Ambito territoriale", value: extractRegione(bando) },
-    { label: "Stato", value: bando.stato },
-    { label: "Apertura", value: bando.stato === "Aperto" ? "Già aperto" : bando.apertura },
-    { label: "Scadenza", value: bando.scadenza },
+    { label: "Apertura", value: aperturaLabel(bando) },
+    { label: "Scadenza", value: scadenzaLabel(bando) },
   ];
 }
 

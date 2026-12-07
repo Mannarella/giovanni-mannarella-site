@@ -83,7 +83,7 @@ function filterBandi(data: any[], limit: number): any[] {
       if (apertura === null || apertura > tre_mesi) continue;
       if (apertura <= today) {
         // Data di apertura raggiunta: mostralo come aperto
-        const aperto = { ...b, stato: "Aperto", apertura: "Aperto" };
+        const aperto = { ...b, stato: "Aperto" }; // la data resta per la scheda
         prepared.push({ bando: aperto, group: scadenza ? 0 : 1, key: scadenza ? scadenza.getTime() : 0 });
       } else {
         prepared.push({ bando: b, group: 2, key: apertura.getTime() });

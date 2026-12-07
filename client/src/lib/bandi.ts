@@ -104,3 +104,50 @@ export function openInSizedWindow(url: string) {
     `noopener,noreferrer,width=${width},height=${height},left=${Math.floor(left)},top=${Math.floor(top)}`
   );
 }
+
+const MESI_IT: Record<string, number> = {
+  gen: 0, feb: 1, mar: 2, apr: 3, mag: 4, giu: 5,
+  lug: 6, ago: 7, set: 8, sett: 8, ott: 9, nov: 10, dic: 11,
+};
+
+/**
+ * Data di apertura dal campo "apertura" ("01 dic 2026", "dal 23 feb 2026",
+ * "01/12/2026"), oppure null se il campo non contiene una data (es. "Aperto").
+ */
+export function parseApertura(apertura: string): Date | null {
+  const clean = (apertura || "").toLowerCase().replace(/^dal?l?['’]?\s*/, "").trim();
+  const parts = clean.split(/\s+/);
+  if (parts.length >= 3) {
+    const day = parseInt(parts[0], 10);
+    const month = MESI_IT[parts[1].replace(/\.$/, "")];
+    const year = parseInt(parts[2], 10);
+    if (!isNaN(day) && month !== undefined && !isNaN(year)) return new Date(year, month, day);
+  }
+  const m = clean.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if (m) return new Date(parseInt(m[3], 10), parseInt(m[2], 10) - 1, parseInt(m[1], 10));
+  return null;
+}
+
+/**
+ * Testo dell'apertura per la scheda: "Aperto dal …" se la data è già
+ * raggiunta, "In apertura dal …" se è futura. Senza data: "Già aperto"
+ * per gli avvisi aperti, altrimenti il valore del campo.
+ */
+export function aperturaLabel(bando: Bando): string {
+  const data = parseApertura(bando.apertura);
+  if (data) {
+    const testo = data.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+    const oggi = new Date();
+    oggi.setHours(0, 0, 0, 0);
+    return data <= oggi ? `Aperto dal ${testo}` : `In apertura dal ${testo}`;
+  }
+  return bando.stato === "Aperto" ? "Già aperto" : bando.apertura;
+}
+
+/** Scadenza in forma estesa ("18 dicembre 2026") se il campo contiene una data */
+export function scadenzaLabel(bando: Bando): string {
+  const data = parseApertura(bando.scadenza);
+  return data
+    ? data.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })
+    : bando.scadenza;
+}
