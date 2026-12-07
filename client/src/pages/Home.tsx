@@ -5,6 +5,8 @@ import { useState, useEffect } from "react";
 import ShareButton from "@/components/ShareButton";
 import NewsModal, { NewsItem } from "@/components/NewsModal";
 import { useAntiBot } from "@/lib/antibot";
+import { Bando } from "@/lib/bandi";
+import BandoModal from "@/components/BandoModal";
 import { LinkedInFeed } from "@/components/LinkedInFeed";
 
 // ---------------------------------------------------------------------------
@@ -111,6 +113,7 @@ export default function Home() {
 
   // Stato popup ricontatto bando
   const [contactModal, setContactModal] = useState<any | null>(null);
+  const [schedaBando, setSchedaBando] = useState<Bando | null>(null);
   const [popupNome, setPopupNome] = useState("");
   const [popupCognome, setPopupCognome] = useState("");
   const [popupAzienda, setPopupAzienda] = useState("");
@@ -123,16 +126,6 @@ export default function Home() {
   // Stato loading per i form
   const [contactLoading, setContactLoading] = useState(false);
   const [popupLoading, setPopupLoading] = useState(false);
-
-  // Apre link esterni in una finestra browser ridimensionata (stessa tecnica di FondiInterprofessionali)
-  const openInSizedWindow = (url: string) => (event: React.MouseEvent<HTMLAnchorElement>) => {
-    event.preventDefault();
-    const width = 980;
-    const height = 720;
-    const left = Math.max(0, window.screenX + (window.outerWidth - width) / 2);
-    const top = Math.max(0, window.screenY + (window.outerHeight - height) / 2);
-    window.open(url, "_blank", `noopener,noreferrer,width=${width},height=${height},left=${Math.floor(left)},top=${Math.floor(top)}`);
-  };
 
   // Stato modale news
   const [newsModal, setNewsModal] = useState<NewsItem | null>(null);
@@ -286,8 +279,18 @@ export default function Home() {
       <NewsModal news={newsModal} onClose={() => setNewsModal(null)} />
 
       {/* Popup ricontatto bando */}
+      {/* Scheda riepilogativa bando */}
+      <BandoModal
+        bando={schedaBando}
+        onClose={() => setSchedaBando(null)}
+        onContact={(b) => {
+          setSchedaBando(null);
+          setContactModal(b);
+        }}
+      />
+
       {contactModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm" onClick={(e) => { if (e.target === e.currentTarget) setContactModal(null); }}>
+        <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm" onClick={(e) => { if (e.target === e.currentTarget) setContactModal(null); }}>
           <div className="bg-background border border-border rounded-2xl shadow-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto">
             <div className="sticky top-0 bg-background border-b border-border px-6 py-4 flex items-start justify-between gap-4 rounded-t-2xl">
               <div>
@@ -525,13 +528,13 @@ export default function Home() {
                         </span>
                       </td>
                       <td className="py-4 px-4">
-                        <a
-                          href={bando.link}
-                          onClick={openInSizedWindow(bando.link)}
+                        <button
+                          type="button"
+                          onClick={() => setSchedaBando(bando)}
                           className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors font-semibold cursor-pointer"
                         >
                           <span>Vedi</span><ArrowRight className="w-4 h-4" />
-                        </a>
+                        </button>
                       </td>
                       <td className="py-4 px-4 text-center">
                         <button

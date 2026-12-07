@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 import { useAntiBot } from "@/lib/antibot";
+import { Bando, extractRegione, extractTipologia } from "@/lib/bandi";
+import BandoModal from "@/components/BandoModal";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -33,70 +35,6 @@ function parseAperturaDate(apertura: string): Date | null {
   const year = parseInt(parts[2], 10);
   if (isNaN(day) || month === undefined || isNaN(year)) return null;
   return new Date(year, month, day);
-}
-
-/**
- * Estrae la regione dal fondo o dal titolo
- */
-function extractRegione(bando: any): string {
-  const regioni = [
-    "Emilia-Romagna",
-    "Veneto",
-    "Toscana",
-    "Calabria",
-    "Sicilia",
-    "Lombardia",
-    "Piemonte",
-    "Campania",
-    "Lazio",
-    "Puglia",
-  ];
-
-  for (const regione of regioni) {
-    if (
-      bando.fondo.toLowerCase().includes(regione.toLowerCase()) ||
-      bando.titolo.toLowerCase().includes(regione.toLowerCase())
-    ) {
-      return regione;
-    }
-  }
-
-  return "Nazionale";
-}
-
-/**
- * Estrae la tipologia di finanziamento dal fondo e dal titolo
- */
-function extractTipologia(bando: any): string {
-  const fondo = bando.fondo.toLowerCase();
-  const titolo = bando.titolo.toLowerCase();
-  const combined = fondo + " " + titolo;
-
-  // Tutti gli strumenti dei fondi interprofessionali (Fondimpresa, Fondirigenti,
-  // FonARCom, Fon.Ter, For.Te., Fondoprofessioni, Fondir, ...) rientrano nella
-  // tipologia "Fondo Interprofessionale", indipendentemente da parole come
-  // "formazione" o "voucher" nel titolo. Si guarda solo il campo "fondo".
-  if (/^(fon|for\.te)/.test(fondo.trim())) {
-    return "Fondo Interprofessionale";
-  }
-
-  if (combined.includes("formazione") || combined.includes("fse")) {
-    return "Formazione";
-  }
-  if (combined.includes("fesr") || combined.includes("investimento")) {
-    return "Investimento / FESR";
-  }
-  if (combined.includes("fondo perduto") || combined.includes("voucher")) {
-    return "Fondo Perduto";
-  }
-  if (combined.includes("credito")) {
-    return "Credito d'Imposta";
-  }
-  if (combined.includes("interprofessionale") || combined.includes("fon")) {
-    return "Fondo Interprofessionale";
-  }
-
-  return "Altro";
 }
 
 /**
@@ -165,6 +103,7 @@ export default function ArchivioOpportunita() {
   const [bandi, setBandi] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const [contactModal, setContactModal] = useState<any | null>(null);
+  const [schedaBando, setSchedaBando] = useState<Bando | null>(null);
   const [popupNome, setPopupNome] = useState("");
   const [popupCognome, setPopupCognome] = useState("");
   const [popupAzienda, setPopupAzienda] = useState("");
@@ -226,15 +165,6 @@ export default function ArchivioOpportunita() {
     return "bg-gray-100 text-gray-800";
   };
 
-  const openInSizedWindow = (url: string) => (event: React.MouseEvent<HTMLAnchorElement>) => {
-    event.preventDefault();
-    const width = 980;
-    const height = 720;
-    const left = Math.max(0, window.screenX + (window.outerWidth - width) / 2);
-    const top = Math.max(0, window.screenY + (window.outerHeight - height) / 2);
-    window.open(url, "_blank", `noopener,noreferrer,width=${width},height=${height},left=${Math.floor(left)},top=${Math.floor(top)}`);
-  };
-
   const handlePopupSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!popupEmail || !popupConsenso || !popupNome || !popupCognome) return;
@@ -283,10 +213,20 @@ export default function ArchivioOpportunita() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
+      {/* Scheda riepilogativa bando */}
+      <BandoModal
+        bando={schedaBando}
+        onClose={() => setSchedaBando(null)}
+        onContact={(b) => {
+          setSchedaBando(null);
+          setContactModal(b);
+        }}
+      />
+
       {/* Popup ricontatto bando */}
       {contactModal && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm"
+          className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm"
           onClick={(e) => {
             if (e.target === e.currentTarget) setContactModal(null);
           }}
@@ -569,14 +509,14 @@ export default function ArchivioOpportunita() {
                         </span>
                       </td>
                       <td className="py-4 px-4">
-                        <a
-                          href={bando.link}
-                          onClick={openInSizedWindow(bando.link)}
+                        <button
+                          type="button"
+                          onClick={() => setSchedaBando(bando)}
                           className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors font-semibold cursor-pointer"
                         >
                           <span>Vedi</span>
                           <ArrowRight className="w-4 h-4" />
-                        </a>
+                        </button>
                       </td>
                       <td className="py-4 px-4 text-center">
                         <button
