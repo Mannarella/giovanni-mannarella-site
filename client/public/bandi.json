@@ -136,6 +136,18 @@
     "presentazione": "Procedura online su fseattuatori.provincia.tn.it con CIE o SPID di livello 2 e marca da bollo da 16 €, dalle 12:00 del 1° dicembre 2026 alle 12:00 del 2 febbraio 2027."
   },
   {
+    "apertura": "18 nov 2026",
+    "fondo": "Erasmus+",
+    "titolo": "Invito a presentare proposte 2027 - EAC/A11/2026",
+    "scadenza": "18 feb 2027",
+    "stato": "Aperto",
+    "link": "https://data.europa.eu/eli/C/2026/6148/oj",
+    "sintesi": "Invito annuale Erasmus+ 2027 per istruzione e formazione, gioventù e sport, pubblicato nella Gazzetta ufficiale dell'Unione europea del 18 novembre 2026. Per gli enti di formazione rilevano soprattutto la mobilità individuale KA1 nella formazione professionale e nell'educazione degli adulti e i partenariati KA2.",
+    "destinatari": "Organizzazioni attive nell'istruzione, nella formazione, nella gioventù e nello sport. Per la maggior parte delle azioni la candidatura si presenta all'Agenzia nazionale Erasmus+ del proprio Paese; alcune azioni sono gestite dall'Agenzia esecutiva europea per l'istruzione e la cultura (EACEA).",
+    "dotazione": "5.360.000.000 € stimati, di cui 4,71 miliardi per istruzione e formazione, 530,95 milioni per la gioventù e 111,86 milioni per lo sport",
+    "presentazione": "Scadenze in ora di Bruxelles: mobilità individuale KA1 nella formazione professionale, nell'istruzione scolastica e nell'educazione degli adulti entro le 12:00 del 18 febbraio 2027; partenariati di cooperazione e partenariati su piccola scala KA2 entro le 12:00 del 9 marzo 2027; sviluppo delle capacità nella formazione professionale entro le 17:00 del 12 maggio 2027; Alleanze per l'innovazione entro le 17:00 del 14 settembre 2027; Centri di eccellenza professionale entro le 17:00 del 16 settembre 2027; riaccreditamento entro le 12:00 del 30 settembre 2027. Modalità di candidatura secondo la Guida al programma 2027."
+  },
+  {
     "apertura": "22 ott 2025",
     "fondo": "For.Te.",
     "titolo": "Avviso 2/25 - Politiche Attive",
@@ -195,6 +207,30 @@
   },
   {
     "apertura": "Aperto",
+    "fondo": "Regione Toscana (FSE+)",
+    "titolo": "Sicurezza e salute nei luoghi di lavoro, il bando 2026 per il finanziamento della formazione aggiuntiva",
+    "scadenza": "30 giu 2027",
+    "stato": "Aperto",
+    "link": "https://www.regione.toscana.it/-/sicurezza-e-salute-nei-luoghi-di-lavoro-il-bando-2026-per-il-finanziamento-della-formazione-aggiuntiva",
+    "sintesi": "Finanziamento di formazione aggiuntiva in materia di sicurezza e salute nei luoghi di lavoro, integrativa rispetto a quella obbligatoria per legge; non è ammessa la formazione generale.",
+    "destinatari": "Proponenti: agenzie formative, da sole o in partenariato con imprese, ATI/ATS, reti e consorzi. Destinatari: lavoratrici e lavoratori (anche in ammortizzatori sociali), titolari, amministratori, soci di cooperativa e coadiuvanti familiari; massimo 25 per edizione.",
+    "dotazione": "2.000.000 €",
+    "contributo": "Contributo pubblico per progetto tra 15.000 € e 120.000 €.",
+    "presentazione": "Procedura online a sportello fino alle 12:00 del 30 giugno 2027, salvo esaurimento anticipato delle risorse."
+  },
+  {
+    "apertura": "01 ott 2025",
+    "fondo": "Regione Toscana (FSE+)",
+    "titolo": "Avviso pubblico 2025 per la formazione del Catalogo dell'offerta formativa \"just in time\"",
+    "scadenza": "31 dic 2027",
+    "stato": "Aperto",
+    "link": "https://www.regione.toscana.it/-/avviso-pubblico-2025-per-la-formazione-del-catalogo-dell-offerta-formativa-just-in-time-",
+    "sintesi": "Selezione degli enti formativi da inserire nel Catalogo dell'offerta formativa just in time, utilizzabile attraverso voucher formativi; il Catalogo è aggiornato ogni mese.",
+    "destinatari": "Enti formativi in possesso dei requisiti previsti dall'avviso.",
+    "presentazione": "Domanda online con il formulario \"Catalogo dell'offerta formativa just in time\" su servizi.toscana.it, soggetta a bollo; scadenze mensili l'ultimo giorno di ogni mese, fino al 31 dicembre 2027."
+  },
+  {
+    "apertura": "Aperto",
     "fondo": "For.Te.",
     "titolo": "Avviso 1/26 - Catalogo Nazionale di Formazione Continua (C.N.F.C.)",
     "scadenza": "fino esaurimento risorse",
@@ -214,6 +250,19 @@
     "destinatari": "Studi e aziende aderenti a Fondoprofessioni, registrati sulla piattaforma; piani presentati e rendicontati dagli enti attuatori titolari di cataloghi accreditati.",
     "dotazione": "2.500.000 € (dopo l'incremento di 500.000 € deliberato il 21 ottobre 2026)",
     "presentazione": "Domanda sulla piattaforma informatica di Fondoprofessioni, secondo la Guida Operativa Ente Proponente, fino ad esaurimento delle risorse."
+  },
+  {
+    "apertura": "27 apr 2026",
+    "fondo": "Regione Calabria (FSE+)",
+    "titolo": "Oikos Calabria",
+    "scadenza": "fino esaurimento risorse",
+    "stato": "Aperto",
+    "link": "https://calabriaeuropa.regione.calabria.it/bando/oikos-calabria/",
+    "sintesi": "Percorsi di formazione per qualifiche professionali dell'edilizia inserite nel Repertorio regionale, seguiti dall'inserimento lavorativo (PR Calabria FSE+, Azione 4.a.1).",
+    "destinatari": "Proponenti: enti bilaterali dell'edilizia e dell'artigianato edile accreditati, anche associati con organismi di formazione, università o ITS, con almeno un'impresa partner. Destinatari: persone disoccupate, inoccupate o inattive residenti o domiciliate in Calabria.",
+    "dotazione": "2.200.000,00 €",
+    "contributo": "Fino a 300.000 € per beneficiario; indennità di frequenza di 5 € lordi/ora; costi indiretti al 7% dei costi diretti.",
+    "presentazione": "Domande fino ad esaurimento delle risorse, con termini sospesi dal 1° al 31 agosto."
   },
   {
     "apertura": "15 dic 2026",
