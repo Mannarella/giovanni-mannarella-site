@@ -26,31 +26,64 @@ export interface Bando {
   presentazione?: string;
 }
 
+const REGIONI_ITALIANE = [
+  "Abruzzo",
+  "Basilicata",
+  "Calabria",
+  "Campania",
+  "Emilia-Romagna",
+  "Friuli Venezia Giulia",
+  "Lazio",
+  "Liguria",
+  "Lombardia",
+  "Marche",
+  "Molise",
+  "Piemonte",
+  "Puglia",
+  "Sardegna",
+  "Sicilia",
+  "Toscana",
+  "Trentino-Alto Adige",
+  "Umbria",
+  "Valle d'Aosta",
+  "Veneto",
+];
+
 /**
- * Estrae la regione dal fondo o dal titolo
+ * Vero se la voce è uno strumento di un fondo interprofessionale
+ * (Fondimpresa, FonDirigenti, FonARCom, Fon.Ter, For.Te., Fondoprofessioni,
+ * Fondir, ...). Si guarda solo il campo "fondo".
+ */
+export function isFondoInterprofessionale(bando: Bando): boolean {
+  return /^(fon|for\.te)/.test(bando.fondo.toLowerCase().trim());
+}
+
+/**
+ * Estrae la regione dal campo "fondo", che segue il formato
+ * "Regione <Nome> (FSE+)" oppure "Provincia autonoma di <Nome> (FSE+)".
+ * In questo modo il filtro dell'archivio mostra tutte le regioni presenti
+ * nell'elenco, senza una lista da aggiornare a mano. Per le voci senza
+ * regione nel campo "fondo" si cerca il nome di una regione nel titolo;
+ * altrimenti la voce è "Nazionale" (fondi interprofessionali, programmi
+ * nazionali) o "Europeo" (Erasmus+ e altri programmi UE).
  */
 export function extractRegione(bando: Bando): string {
-  const regioni = [
-    "Emilia-Romagna",
-    "Veneto",
-    "Toscana",
-    "Calabria",
-    "Sicilia",
-    "Lombardia",
-    "Piemonte",
-    "Campania",
-    "Lazio",
-    "Puglia",
-  ];
+  const fondo = bando.fondo.trim();
 
-  for (const regione of regioni) {
-    if (
-      bando.fondo.toLowerCase().includes(regione.toLowerCase()) ||
-      bando.titolo.toLowerCase().includes(regione.toLowerCase())
-    ) {
-      return regione;
-    }
+  const provincia = fondo.match(/^Provincia autonoma di\s+(.+?)\s*(\(|$)/i);
+  if (provincia) return `Provincia autonoma di ${provincia[1].trim()}`;
+
+  const regione = fondo.match(/^Regione\s+(.+?)\s*(\(|$)/i);
+  if (regione) return regione[1].trim();
+
+  if (isFondoInterprofessionale(bando)) return "Nazionale";
+
+  const titolo = bando.titolo.toLowerCase();
+  for (const r of REGIONI_ITALIANE) {
+    if (titolo.includes(r.toLowerCase())) return r;
   }
+
+  if (/erasmus|europe|\bue\b|commissione/i.test(fondo)) return "Europeo";
 
   return "Nazionale";
 }
@@ -67,7 +100,7 @@ export function extractTipologia(bando: Bando): string {
   // FonARCom, Fon.Ter, For.Te., Fondoprofessioni, Fondir, ...) rientrano nella
   // tipologia "Fondo Interprofessionale", indipendentemente da parole come
   // "formazione" o "voucher" nel titolo. Si guarda solo il campo "fondo".
-  if (/^(fon|for\.te)/.test(fondo.trim())) {
+  if (isFondoInterprofessionale(bando)) {
     return "Fondo Interprofessionale";
   }
 
