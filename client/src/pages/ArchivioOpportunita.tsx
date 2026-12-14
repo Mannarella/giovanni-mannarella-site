@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useAntiBot } from "@/lib/antibot";
-import { Bando, extractRegione, extractTipologia, bandoSlug } from "@/lib/bandi";
+import { Bando, extractRegione, extractTipologia, bandoSlug, isFondoInterprofessionale } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -118,6 +118,7 @@ export default function ArchivioOpportunita() {
   const [selectedRegione, setSelectedRegione] = useState<string>("Tutti");
   const [selectedTipologia, setSelectedTipologia] = useState<string>("Tutti");
   const [selectedScadenza, setSelectedScadenza] = useState<string>("Tutti");
+  const [selectedFondo, setSelectedFondo] = useState<string>("Tutti");
 
   useEffect(() => {
     fetch("/bandi.json")
@@ -138,10 +139,17 @@ export default function ArchivioOpportunita() {
       });
   }, []);
 
-  // Estrai opzioni uniche per i filtri
+  // Estrai opzioni uniche per i filtri: le regioni in ordine alfabetico,
+  // con "Nazionale" ed "Europeo" in fondo
+  const ordineRegioni = (r: string) => (r === "Nazionale" ? 1 : r === "Europeo" ? 2 : 0);
   const regioni = Array.from(
     new Set(bandi.map((b) => extractRegione(b)))
-  ).sort();
+  ).sort((a, b) => ordineRegioni(a) - ordineRegioni(b) || a.localeCompare(b, "it"));
+  // Un'azienda aderisce a un solo fondo interprofessionale: il filtro
+  // permette di vedere gli strumenti di un fondo specifico
+  const fondiInterprofessionali = Array.from(
+    new Set(bandi.filter((b) => isFondoInterprofessionale(b)).map((b) => b.fondo))
+  ).sort((a, b) => a.localeCompare(b, "it"));
   const tipologie = Array.from(
     new Set(bandi.map((b) => extractTipologia(b)))
   ).sort();
@@ -160,6 +168,8 @@ export default function ArchivioOpportunita() {
     if (selectedTipologia !== "Tutti" && tipologia !== selectedTipologia)
       return false;
     if (selectedScadenza !== "Tutti" && scadenza !== selectedScadenza)
+      return false;
+    if (selectedFondo !== "Tutti" && bando.fondo !== selectedFondo)
       return false;
 
     return true;
@@ -225,6 +235,7 @@ export default function ArchivioOpportunita() {
     setSelectedRegione("Tutti");
     setSelectedTipologia("Tutti");
     setSelectedScadenza("Tutti");
+    setSelectedFondo("Tutti");
   };
 
   return (
@@ -406,7 +417,7 @@ export default function ArchivioOpportunita() {
           {/* Filtri */}
           <div className="mb-10 p-6 bg-card border border-border rounded-lg">
             <h2 className="text-lg font-bold text-foreground mb-4">Filtra per:</h2>
-            <div className="grid md:grid-cols-3 gap-4 mb-4">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
               <div>
                 <label className="block text-sm font-semibold text-foreground mb-2">
                   Regione
@@ -439,6 +450,25 @@ export default function ArchivioOpportunita() {
                     {tipologie.map((tipologia) => (
                       <SelectItem key={tipologia} value={tipologia}>
                         {tipologia}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold text-foreground mb-2">
+                  Fondo Interprofessionale
+                </label>
+                <Select value={selectedFondo} onValueChange={setSelectedFondo}>
+                  <SelectTrigger className="w-full">
+                    <SelectValue placeholder="Seleziona fondo" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="Tutti">Tutti i fondi</SelectItem>
+                    {fondiInterprofessionali.map((fondo) => (
+                      <SelectItem key={fondo} value={fondo}>
+                        {fondo}
                       </SelectItem>
                     ))}
                   </SelectContent>
