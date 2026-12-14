@@ -89,6 +89,32 @@ export function extractRegione(bando: Bando): string {
 }
 
 /**
+ * Ambito territoriale della voce: "Regionale" se il campo "fondo" indica una
+ * regione o una provincia autonoma, "Europeo" per Erasmus+ e altri programmi
+ * UE, "Nazionale" per tutto il resto (fondi interprofessionali, programmi
+ * nazionali).
+ */
+export function extractAmbito(bando: Bando): "Regionale" | "Nazionale" | "Europeo" {
+  const regione = extractRegione(bando);
+  if (regione === "Europeo") return "Europeo";
+  if (regione === "Nazionale") return "Nazionale";
+  return "Regionale";
+}
+
+/**
+ * Linea di finanziamento della voce: per i fondi interprofessionali è il fondo
+ * stesso (Fondimpresa, FonARCom, ...), perché un'azienda aderisce a un solo
+ * fondo; per le altre voci è il programma indicato tra parentesi nel campo
+ * "fondo" (FSE+, FESR, ...), oppure il campo "fondo" se non ci sono parentesi.
+ */
+export function extractLinea(bando: Bando): string {
+  if (isFondoInterprofessionale(bando)) return bando.fondo.trim();
+  const tra = bando.fondo.match(/\(([^)]+)\)\s*$/);
+  if (tra) return tra[1].trim();
+  return bando.fondo.trim();
+}
+
+/**
  * Estrae la tipologia di finanziamento dal fondo e dal titolo
  */
 export function extractTipologia(bando: Bando): string {

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useAntiBot } from "@/lib/antibot";
-import { Bando, extractRegione, extractTipologia, bandoSlug, isFondoInterprofessionale } from "@/lib/bandi";
+import { Bando, extractRegione, extractTipologia, extractAmbito, extractLinea, bandoSlug } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -114,11 +114,37 @@ export default function ArchivioOpportunita() {
   const [popupError, setPopupError] = useState(false);
   const [popupLoading, setPopupLoading] = useState(false);
 
-  // Filtri
+  // Filtri a cascata: ambito -> regione (solo per l'ambito regionale) ->
+  // tipologia -> linea di finanziamento o fondo interprofessionale.
+  // Cambiare un filtro azzera quelli che seguono.
+  const [selectedAmbito, setSelectedAmbito] = useState<string>("Tutti");
   const [selectedRegione, setSelectedRegione] = useState<string>("Tutti");
   const [selectedTipologia, setSelectedTipologia] = useState<string>("Tutti");
+  const [selectedLinea, setSelectedLinea] = useState<string>("Tutti");
   const [selectedScadenza, setSelectedScadenza] = useState<string>("Tutti");
-  const [selectedFondo, setSelectedFondo] = useState<string>("Tutti");
+
+  const cambiaAmbito = (v: string) => {
+    setSelectedAmbito(v);
+    setSelectedRegione("Tutti");
+    setSelectedTipologia("Tutti");
+    setSelectedLinea("Tutti");
+    setSelectedScadenza("Tutti");
+  };
+  const cambiaRegione = (v: string) => {
+    setSelectedRegione(v);
+    setSelectedTipologia("Tutti");
+    setSelectedLinea("Tutti");
+    setSelectedScadenza("Tutti");
+  };
+  const cambiaTipologia = (v: string) => {
+    setSelectedTipologia(v);
+    setSelectedLinea("Tutti");
+    setSelectedScadenza("Tutti");
+  };
+  const cambiaLinea = (v: string) => {
+    setSelectedLinea(v);
+    setSelectedScadenza("Tutti");
+  };
 
   useEffect(() => {
     fetch("/bandi.json")
@@ -139,41 +165,46 @@ export default function ArchivioOpportunita() {
       });
   }, []);
 
-  // Estrai opzioni uniche per i filtri: le regioni in ordine alfabetico,
-  // con "Nazionale" ed "Europeo" in fondo
-  const ordineRegioni = (r: string) => (r === "Nazionale" ? 1 : r === "Europeo" ? 2 : 0);
-  const regioni = Array.from(
-    new Set(bandi.map((b) => extractRegione(b)))
-  ).sort((a, b) => ordineRegioni(a) - ordineRegioni(b) || a.localeCompare(b, "it"));
-  // Un'azienda aderisce a un solo fondo interprofessionale: il filtro
-  // permette di vedere gli strumenti di un fondo specifico
-  const fondiInterprofessionali = Array.from(
-    new Set(bandi.filter((b) => isFondoInterprofessionale(b)).map((b) => b.fondo))
-  ).sort((a, b) => a.localeCompare(b, "it"));
-  const tipologie = Array.from(
-    new Set(bandi.map((b) => extractTipologia(b)))
-  ).sort();
-  const scadenze = Array.from(
-    new Set(bandi.map((b) => extractScadenzaCategory(b.scadenza)))
-  ).sort();
+  const unici = (valori: string[]) =>
+    Array.from(new Set(valori)).sort((x, y) => x.localeCompare(y, "it"));
 
-  // Filtra i bandi in base ai criteri selezionati
-  const filteredBandi = bandi.filter((bando) => {
-    const regione = extractRegione(bando);
-    const tipologia = extractTipologia(bando);
-    const scadenza = extractScadenzaCategory(bando.scadenza);
+  // 1. Ambito: regionale, nazionale, europeo
+  const ambiti = ["Regionale", "Nazionale", "Europeo"].filter((a) =>
+    bandi.some((b) => extractAmbito(b) === a)
+  );
+  const step1 = bandi.filter(
+    (b) => selectedAmbito === "Tutti" || extractAmbito(b) === selectedAmbito
+  );
 
-    if (selectedRegione !== "Tutti" && regione !== selectedRegione)
-      return false;
-    if (selectedTipologia !== "Tutti" && tipologia !== selectedTipologia)
-      return false;
-    if (selectedScadenza !== "Tutti" && scadenza !== selectedScadenza)
-      return false;
-    if (selectedFondo !== "Tutti" && bando.fondo !== selectedFondo)
-      return false;
+  // 1-bis. Regione, solo per l'ambito regionale
+  const mostraRegione = selectedAmbito === "Regionale";
+  const regioni = unici(step1.map((b) => extractRegione(b)));
+  const step1b = step1.filter(
+    (b) => !mostraRegione || selectedRegione === "Tutti" || extractRegione(b) === selectedRegione
+  );
 
-    return true;
-  });
+  // 2. Tipologia di finanziamento
+  const tipologie = unici(step1b.map((b) => extractTipologia(b)));
+  const step2 = step1b.filter(
+    (b) => selectedTipologia === "Tutti" || extractTipologia(b) === selectedTipologia
+  );
+
+  // 3. Linea di finanziamento o fondo interprofessionale, dopo la tipologia
+  const mostraLinea = selectedTipologia !== "Tutti";
+  const etichettaLinea =
+    selectedTipologia === "Fondo Interprofessionale"
+      ? "Fondo Interprofessionale"
+      : "Linea di Finanziamento";
+  const linee = unici(step2.map((b) => extractLinea(b)));
+  const step3 = step2.filter(
+    (b) => !mostraLinea || selectedLinea === "Tutti" || extractLinea(b) === selectedLinea
+  );
+
+  // Scadenza, sulle voci rimaste
+  const scadenze = unici(step3.map((b) => extractScadenzaCategory(b.scadenza)));
+  const filteredBandi = step3.filter(
+    (b) => selectedScadenza === "Tutti" || extractScadenzaCategory(b.scadenza) === selectedScadenza
+  );
 
   const getStatoBadgeColor = (stato: string) => {
     if (stato === "Aperto") return "bg-green-100 text-green-800";
@@ -231,12 +262,7 @@ export default function ArchivioOpportunita() {
     window.history.replaceState(null, "", "/opportunita");
   };
 
-  const resetFilters = () => {
-    setSelectedRegione("Tutti");
-    setSelectedTipologia("Tutti");
-    setSelectedScadenza("Tutti");
-    setSelectedFondo("Tutti");
-  };
+  const resetFilters = () => cambiaAmbito("Tutti");
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -420,60 +446,85 @@ export default function ArchivioOpportunita() {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
               <div>
                 <label className="block text-sm font-semibold text-foreground mb-2">
-                  Regione
+                  Ambito
                 </label>
-                <Select value={selectedRegione} onValueChange={setSelectedRegione}>
+                <Select value={selectedAmbito} onValueChange={cambiaAmbito}>
                   <SelectTrigger className="w-full">
-                    <SelectValue placeholder="Seleziona regione" />
+                    <SelectValue placeholder="Seleziona ambito" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="Tutti">Tutte le regioni</SelectItem>
-                    {regioni.map((regione) => (
-                      <SelectItem key={regione} value={regione}>
-                        {regione}
+                    <SelectItem value="Tutti">Tutti gli ambiti</SelectItem>
+                    {ambiti.map((v) => (
+                      <SelectItem key={v} value={v}>
+                        {v}
                       </SelectItem>
                     ))}
                   </SelectContent>
                 </Select>
               </div>
+
+              {mostraRegione && (
+                <div>
+                  <label className="block text-sm font-semibold text-foreground mb-2">
+                    Regione
+                  </label>
+                  <Select value={selectedRegione} onValueChange={cambiaRegione}>
+                    <SelectTrigger className="w-full">
+                      <SelectValue placeholder="Seleziona regione" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="Tutti">Tutte le regioni</SelectItem>
+                      {regioni.map((v) => (
+                        <SelectItem key={v} value={v}>
+                          {v}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+              )}
 
               <div>
                 <label className="block text-sm font-semibold text-foreground mb-2">
                   Tipologia di Finanziamento
                 </label>
-                <Select value={selectedTipologia} onValueChange={setSelectedTipologia}>
+                <Select value={selectedTipologia} onValueChange={cambiaTipologia}>
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Seleziona tipologia" />
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="Tutti">Tutte le tipologie</SelectItem>
-                    {tipologie.map((tipologia) => (
-                      <SelectItem key={tipologia} value={tipologia}>
-                        {tipologia}
+                    {tipologie.map((v) => (
+                      <SelectItem key={v} value={v}>
+                        {v}
                       </SelectItem>
                     ))}
                   </SelectContent>
                 </Select>
               </div>
 
-              <div>
-                <label className="block text-sm font-semibold text-foreground mb-2">
-                  Fondo Interprofessionale
-                </label>
-                <Select value={selectedFondo} onValueChange={setSelectedFondo}>
-                  <SelectTrigger className="w-full">
-                    <SelectValue placeholder="Seleziona fondo" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="Tutti">Tutti i fondi</SelectItem>
-                    {fondiInterprofessionali.map((fondo) => (
-                      <SelectItem key={fondo} value={fondo}>
-                        {fondo}
+              {mostraLinea && (
+                <div>
+                  <label className="block text-sm font-semibold text-foreground mb-2">
+                    {etichettaLinea}
+                  </label>
+                  <Select value={selectedLinea} onValueChange={cambiaLinea}>
+                    <SelectTrigger className="w-full">
+                      <SelectValue placeholder="Seleziona" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="Tutti">
+                        {selectedTipologia === "Fondo Interprofessionale" ? "Tutti i fondi" : "Tutte le linee"}
                       </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
+                      {linee.map((v) => (
+                        <SelectItem key={v} value={v}>
+                          {v}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+              )}
 
               <div>
                 <label className="block text-sm font-semibold text-foreground mb-2">
@@ -485,9 +536,9 @@ export default function ArchivioOpportunita() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="Tutti">Tutte le scadenze</SelectItem>
-                    {scadenze.map((scadenza) => (
-                      <SelectItem key={scadenza} value={scadenza}>
-                        {scadenza}
+                    {scadenze.map((v) => (
+                      <SelectItem key={v} value={v}>
+                        {v}
                       </SelectItem>
                     ))}
                   </SelectContent>
