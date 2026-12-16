@@ -13,6 +13,8 @@ export interface Servizio {
   consegna: string;
   passaggi: string[];
   canali: string[];
+  /** Pulsante facoltativo sotto i passaggi della pagina di dettaglio. */
+  approfondimento?: { testo: string; href: string };
 }
 
 const CANALI = ["Fondimpresa", "Fondirigenti", "FonARCom", "Fon.Ter", "For.Te", "FSE+", "Erasmus+", "Programmi UE"];
@@ -118,6 +120,7 @@ export const SERVIZI: Servizio[] = [
       "Progettazione e, se serve, caricamento sulle piattaforme dei fondi e degli enti finanziatori e supporto nella rendicontazione.",
     ],
     canali: ["Fondimpresa", "FonARCom", "Fon.Ter", "For.Te", "FSE+", "Erasmus+"],
+    approfondimento: { testo: "Hai già visto come lavoro?", href: "/collaborazioni" },
   },
 ];
 

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { useAntiBot } from "@/lib/antibot";
 import { getServizio } from "@/lib/servizi";
@@ -97,6 +97,13 @@ export default function Servizio({ params }: { params: { slug: string } }) {
                     </li>
                   ))}
                 </ol>
+                {servizio.approfondimento && (
+                  <a href={servizio.approfondimento.href} className="inline-block pt-2">
+                    <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10">
+                      {servizio.approfondimento.testo} <ArrowRight className="ml-2 w-4 h-4" />
+                    </Button>
+                  </a>
+                )}
               </section>
 
               <div className="flex flex-wrap gap-2 items-center">
