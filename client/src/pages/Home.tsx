@@ -444,12 +444,25 @@ export default function Home() {
             </div>
 
             {/* LinkedIn posts */}
-            <div>
+            <div className="min-w-0 w-full max-w-md mx-auto md:mx-0">
               <div className="flex items-center gap-2 mb-4">
                 <Linkedin className="w-5 h-5 text-[#0A66C2]" />
                 <span className="font-semibold text-foreground text-sm">Ultimi post su LinkedIn</span>
               </div>
-              <LinkedInFeed />
+              {/* Contenimento del widget: larghezza massima, altezza massima con
+                  scorrimento interno, così il feed non invade la pagina
+                  qualunque layout usi il fornitore */}
+              <div className="max-h-[520px] md:max-h-[620px] overflow-y-auto overflow-x-hidden overscroll-contain rounded-lg border border-border">
+                <LinkedInFeed />
+              </div>
+              <a
+                href="https://www.linkedin.com/in/mannarella/recent-activity/all/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1 text-sm text-primary hover:text-primary/80 transition-colors"
+              >
+                Tutti i post su LinkedIn <ArrowRight className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>
