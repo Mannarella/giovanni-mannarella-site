@@ -6,10 +6,7 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
-import FondiInterprofessionali from "./pages/FondiInterprofessionali";
-import Europrogettazione from "./pages/Europrogettazione";
-import QualificheRegolamentate from "./pages/QualificheRegolamentate";
-import FinanzaAgevolata from "./pages/FinanzaAgevolata";
+import Servizio from "./pages/Servizio";
 import ArchivioNews from "./pages/ArchivioNews";
 import ArchivioOpportunita from "./pages/ArchivioOpportunita";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -20,10 +17,7 @@ function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
-      <Route path={"/servizi/fondi-interprofessionali"} component={FondiInterprofessionali} />
-      <Route path={"/servizi/europrogettazione"} component={Europrogettazione} />
-      <Route path={"/servizi/qualifiche-regolamentate"} component={QualificheRegolamentate} />
-      <Route path={"/servizi/finanza-agevolata"} component={FinanzaAgevolata} />
+      <Route path={"/servizi/:slug"} component={Servizio} />
       <Route path={"/archivio-news"} component={ArchivioNews} />
       <Route path={"/opportunita"} component={ArchivioOpportunita} />
       <Route path={"/privacy-policy"} component={PrivacyPolicy} />

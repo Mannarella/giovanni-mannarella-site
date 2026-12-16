@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { Mail, Linkedin, ArrowRight, BookOpen, Briefcase, Users, Zap, MessageCircle, X } from "lucide-react";
+import { Mail, Linkedin, ArrowRight, MessageCircle, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import ShareButton from "@/components/ShareButton";
 import NewsModal, { NewsItem } from "@/components/NewsModal";
@@ -8,6 +8,7 @@ import { useAntiBot } from "@/lib/antibot";
 import { Bando } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { LinkedInFeed } from "@/components/LinkedInFeed";
+import { SERVIZI, SERVIZI_HOME, SERVIZIO_ENTI, INTRO_SERVIZI, getServizio } from "@/lib/servizi";
 
 // ---------------------------------------------------------------------------
 // Helpers per il parsing delle date di apertura bandi (formato italiano)
@@ -196,32 +197,11 @@ export default function Home() {
     }
   };
 
-  const services = [
-    {
-      icon: Briefcase,
-      title: "Progettazione Fondi Interprofessionali",
-      description: "Sviluppo progetti su FonARCom, Fondimpresa, Fon.Ter. e altri fondi con analisi dei bisogni personalizzata.",
-      color: "bg-[oklch(0.65_0.15_35)]",
-    },
-    {
-      icon: BookOpen,
-      title: "Europrogettazione",
-      description: "Progettazione di iniziative FESR, FSE e altri programmi europei secondo le specifiche dei bandi.",
-      color: "bg-[oklch(0.75_0.08_145)]",
-    },
-    {
-      icon: Users,
-      title: "Finanziamenti Regionali per la Formazione",
-      description: "Gestione percorsi formativi per qualifiche nazionali e regionali a valere su FSE+ e FESR.",
-      color: "bg-[oklch(0.72_0.08_15)]",
-    },
-    {
-      icon: Zap,
-      title: "Finanza Agevolata",
-      description: "Supporto nella progettazione di iniziative di finanza agevolata con analisi tecnico-economiche complete.",
-      color: "bg-[oklch(0.65_0.15_35)]",
-    },
-  ];
+  // Sezione "I Miei Servizi": griglia dei servizi e fascia dedicata agli enti
+  const serviziVisibili = SERVIZI_HOME
+    .map((slug) => getServizio(slug))
+    .filter((x): x is (typeof SERVIZI)[number] => Boolean(x));
+  const servizioEnti = getServizio(SERVIZIO_ENTI);
 
   // Gestione News
   const [staticNews, setStaticNews] = useState<any[] | null>(null);
@@ -459,25 +439,54 @@ export default function Home() {
       <section id="servizi" className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl font-bold mb-3 text-foreground">I Miei Servizi</h2>
-          <p className="text-lg text-foreground/70 mb-10 max-w-2xl">Offro una gamma completa di servizi specializzati per supportare la crescita e lo sviluppo della tua organizzazione.</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            {services.map((service, idx) => {
-              const Icon = service.icon;
-              const serviceLinks = ["/servizi/fondi-interprofessionali", "/servizi/europrogettazione", "/servizi/qualifiche-regolamentate", "/servizi/finanza-agevolata"];
+          <p className="text-lg text-foreground/70 mb-3 max-w-3xl">Offro una gamma completa di servizi specializzati per supportare la crescita e lo sviluppo della tua organizzazione.</p>
+          <p className="text-base text-foreground/60 mb-8 max-w-3xl leading-relaxed">{INTRO_SERVIZI}</p>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+            {serviziVisibili.map((servizio) => {
               return (
-                <a href={serviceLinks[idx]} key={idx}>
-                  <Card className="p-5 hover:shadow-warm transition-all duration-300 hover:-translate-y-1 bg-card border-border cursor-pointer h-full">
-                    <div className="flex items-center gap-3 mb-3">
-                      <div className={`${service.color} w-10 h-10 shrink-0 rounded-lg flex items-center justify-center`}><Icon className="w-5 h-5 text-white" /></div>
-                      <h3 className="text-xl font-bold text-foreground leading-snug">{service.title}</h3>
+                <a href={`/servizi/${servizio.slug}`} key={servizio.slug} className="block">
+                  <Card className="p-5 h-full flex flex-col gap-3 bg-card border-border hover:shadow-warm transition-all duration-300 hover:-translate-y-1">
+                    <span className="text-xs font-semibold tracking-wider uppercase text-primary">
+                      {servizio.etichetta}
+                    </span>
+                    <h3 className="text-xl font-bold text-foreground leading-snug">{servizio.titolo}</h3>
+                    <p className="text-foreground/70 leading-relaxed text-sm">{servizio.lead}</p>
+                    <div className="border-t border-border pt-3">
+                      <div className="text-xs font-semibold tracking-wider uppercase text-foreground/60 mb-1">Cosa ricevi</div>
+                      <p className="text-sm text-foreground/80 leading-relaxed">{servizio.cosaRicevi}</p>
                     </div>
-                    <p className="text-foreground/70 leading-relaxed text-sm">{service.description}</p>
-                    <div className="mt-3 flex items-center gap-2 text-primary font-semibold text-sm"><span>Scopri di più</span><ArrowRight className="w-4 h-4" /></div>
+                    <div className="flex flex-wrap gap-1">
+                      {servizio.canali.map((c) => (
+                        <span key={c} className="text-[11px] px-2 py-0.5 rounded-full bg-primary/10 text-foreground/80">{c}</span>
+                      ))}
+                    </div>
+                    <div className="mt-auto pt-2 flex items-center gap-2 text-primary font-semibold text-sm">
+                      <span>Come funziona</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </div>
                   </Card>
                 </a>
               );
             })}
           </div>
+
+          {servizioEnti && (
+            <div className="mt-6 rounded-xl bg-primary/10 p-6 md:p-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-5">
+              <div className="flex-[1_1_520px] min-w-0 space-y-2">
+                <span className="text-xs font-semibold tracking-wider uppercase text-primary">Per enti di formazione e società di consulenza</span>
+                <h3 className="text-2xl font-bold text-foreground">{servizioEnti.titolo}</h3>
+                <p className="text-foreground/70 leading-relaxed">
+                  Scrivo e presento piani e progetti a vostro nome quando avvisi e call da presidiare superano le forze interne, a progetto o in collaborazione continuativa.
+                </p>
+              </div>
+              <a href={`/servizi/${servizioEnti.slug}`}>
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  Come collaboriamo <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </a>
+            </div>
+          )}
         </div>
       </section>
 
