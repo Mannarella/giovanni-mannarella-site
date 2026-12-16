@@ -3,16 +3,15 @@ import { useEffect } from "react";
 /**
  * Box "Ultimi post su LinkedIn" in homepage.
  *
- * Fornitore attivo: Curator.io (feed del profilo personale, piano gratuito,
- * aggiornamento ogni 24 ore).
+ * Fornitore attivo: SociableKit (embed-id 25724126), ripristinato il
+ * 16/12/2026 perché il feed Curator.io risultava in pausa.
  *
- * Per tornare a SociableKit basta cambiare LINKEDIN_FEED_PROVIDER in
- * "sociablekit": il codice del widget precedente è conservato qui sotto,
- * invariato (embed-id 25724126).
+ * Il fornitore si sceglie con LINKEDIN_FEED_PROVIDER ("sociablekit" o
+ * "curator"); il codice di entrambi è conservato qui sotto.
  */
 export type LinkedInFeedProvider = "curator" | "sociablekit";
 
-export const LINKEDIN_FEED_PROVIDER: LinkedInFeedProvider = "curator";
+export const LINKEDIN_FEED_PROVIDER: LinkedInFeedProvider = "sociablekit";
 
 // --- Curator.io -------------------------------------------------------------
 
