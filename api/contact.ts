@@ -81,6 +81,7 @@ export default async function handler(req, res) {
   const titoloBando = clean(body.titoloBando, 500);
   const servizio = clean(body.servizio, 200);
   const opportunita = clean(body.opportunita, 500);
+  const situazione = clean(body.situazione, 2000);
 
   if (!nome || !email) {
     return res.status(400).json({ error: "Nome ed email sono obbligatori." });
@@ -114,8 +115,10 @@ export default async function handler(req, res) {
         <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Nome:</td><td>${esc(nome)}</td></tr>
         <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Email:</td><td><a href="mailto:${esc(email)}">${esc(email)}</a></td></tr>
         <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Telefono:</td><td>${esc(telefono) || "—"}</td></tr>
+        <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Azienda / Ente:</td><td>${esc(azienda) || "—"}</td></tr>
         <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Servizio:</td><td>${esc(servizio) || "—"}</td></tr>
-        <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Interesse specifico:</td><td>${esc(opportunita) || "—"}</td></tr>
+        ${opportunita ? `<tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;">Interesse specifico:</td><td>${esc(opportunita)}</td></tr>` : ""}
+        <tr><td style="padding:4px 12px 4px 0;font-weight:bold;color:#555;vertical-align:top;">Situazione:</td><td>${esc(situazione) || "—"}</td></tr>
       </table>
       <p style="font-family:sans-serif;font-size:12px;color:#999;margin-top:20px;">Inviato dal form servizi di mannarella.com</p>
     `;

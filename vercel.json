@@ -3,6 +3,23 @@
   "buildCommand": "pnpm run build:static",
   "outputDirectory": "dist/public",
   "framework": "vite",
+  "redirects": [
+    {
+      "source": "/servizi/fondi-interprofessionali",
+      "destination": "/servizi/progettazione",
+      "permanent": true
+    },
+    {
+      "source": "/servizi/europrogettazione",
+      "destination": "/servizi/progettazione",
+      "permanent": true
+    },
+    {
+      "source": "/servizi/qualifiche-regolamentate",
+      "destination": "/servizi/progettazione",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!api/).*)",
