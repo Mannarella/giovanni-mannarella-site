@@ -25,18 +25,6 @@
     "presentazione": "Presentazione dei progetti tramite il sistema SISPREG2014; la sedicesima finestra chiude alle 12:00 del 31 dicembre 2026."
   },
   {
-    "apertura": "27 ott 2026",
-    "fondo": "FonARCom",
-    "titolo": "Avviso 02/2026 - Generalista UCS (II Finestra)",
-    "scadenza": "15 gen 2027",
-    "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-generale/avviso-02-2026-generalista-ucs/",
-    "sintesi": "Avviso generalista per il finanziamento di piani di formazione continua con rendicontazione a unità di costo standard, articolato in tre finestre. La seconda finestra è aperta su FARC Interattivo dal 27 ottobre 2026; la terza sarà pubblicata il 1° marzo 2027.",
-    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
-    "dotazione": "6.500.000,00 € per finestra (19.500.000,00 € complessivi)",
-    "presentazione": "Invio telematico su FARC Interattivo. Seconda finestra: parere delle Parti Sociali entro le 16:00 del 26 novembre 2026; chiusura entro le 16:00 del 15 gennaio 2027. Terza finestra: parere entro le 16:00 del 1° aprile 2027 e chiusura entro le 16:00 del 7 maggio 2027."
-  },
-  {
     "apertura": "Aperto",
     "fondo": "Provincia autonoma di Bolzano (FSE+)",
     "titolo": "6° Avviso - Priorità 2 Istruzione e formazione - Obiettivo Specifico f)",
@@ -149,6 +137,19 @@
     "presentazione": "Candidatura entro le 12:00 (ora di Bruxelles) del 18 febbraio 2027, secondo le modalità della Guida al programma 2027."
   },
   {
+    "apertura": "15 dic 2026",
+    "fondo": "FonARCom",
+    "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
+    "scadenza": "22 feb 2027",
+    "stato": "Aperto",
+    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/",
+    "sintesi": "Avviso tematico Diginnova Agile per il finanziamento della formazione continua, a sportello su due finestre. La presentazione su FARC Interattivo è aperta dalle 9:00 del 15 dicembre 2026.",
+    "destinatari": "Proponenti: aziende aderenti per i propri dipendenti, enti di formazione accreditati iscritti all'Albo FonARCom, titolari di Sistema di Imprese o di Conto Formazione, ATS tra enti accreditati. Il soggetto attuatore deve essere tra i Soggetti Titolati ai sensi del Regolamento IVC di FonARCom o coinvolgerne uno come partner. Destinatari: dipendenti delle aziende aderenti.",
+    "dotazione": "10.000.000,00 €",
+    "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
+    "presentazione": "Prima finestra: parere delle Parti Sociali entro le 16:00 del 22 febbraio 2027, chiusura entro le 16:00 del 24 marzo 2027. Seconda finestra: 23 aprile e 28 maggio 2027."
+  },
+  {
     "apertura": "22 ott 2025",
     "fondo": "For.Te.",
     "titolo": "Avviso 2/25 - Politiche Attive",
@@ -173,19 +174,6 @@
     "presentazione": "Candidatura entro le 12:00 (ora di Bruxelles) del 9 marzo 2027; per i partenariati di cooperazione presentati da ONG europee il termine è alle 17:00 dello stesso giorno. Modalità secondo la Guida al programma 2027."
   },
   {
-    "apertura": "15 dic 2026",
-    "fondo": "FonARCom",
-    "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
-    "scadenza": "24 mar 2027",
-    "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/",
-    "sintesi": "Avviso tematico Diginnova Agile per il finanziamento della formazione continua, a sportello su due finestre. La presentazione su FARC Interattivo è aperta dalle 9:00 del 15 dicembre 2026.",
-    "destinatari": "Proponenti: aziende aderenti per i propri dipendenti, enti di formazione accreditati iscritti all'Albo FonARCom, titolari di Sistema di Imprese o di Conto Formazione, ATS tra enti accreditati. Il soggetto attuatore deve essere tra i Soggetti Titolati ai sensi del Regolamento IVC di FonARCom o coinvolgerne uno come partner. Destinatari: dipendenti delle aziende aderenti.",
-    "dotazione": "10.000.000,00 €",
-    "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
-    "presentazione": "Prima finestra: parere delle Parti Sociali entro le 16:00 del 22 febbraio 2027, chiusura entro le 16:00 del 24 marzo 2027. Seconda finestra: 23 aprile e 28 maggio 2027."
-  },
-  {
     "apertura": "03 mar 2025",
     "fondo": "Provincia autonoma di Trento (FSE+)",
     "titolo": "Presentazione di progetti per realizzare percorsi di formazione continua",
@@ -199,21 +187,10 @@
     "presentazione": "Domanda online sulla procedura Presentazione e gestione interventi formativi (fseattuatori.provincia.tn.it), con marca da bollo, dalle 12:30 del 3 marzo 2025 alle 12:30 del 30 aprile 2027, salvo esaurimento anticipato delle risorse; valutazione a cadenza bimestrale."
   },
   {
-    "apertura": "18 nov 2026",
-    "fondo": "Erasmus+",
-    "titolo": "Invito 2027 EAC/A11/2026 - Sviluppo delle capacità nella formazione professionale",
-    "scadenza": "12 mag 2027",
-    "stato": "Aperto",
-    "link": "https://data.europa.eu/eli/C/2026/6148/oj",
-    "sintesi": "Azione dell'invito Erasmus+ 2027 (EAC/A11/2026), pubblicato nella Gazzetta ufficiale dell'Unione europea del 18 novembre 2026 con una dotazione complessiva stimata di 5,36 miliardi di euro che finanzia progetti di sviluppo delle capacità nel settore della formazione professionale.",
-    "destinatari": "Organizzazioni attive nell'istruzione, nella formazione, nella gioventù e nello sport. Per la maggior parte delle azioni la candidatura si presenta all'Agenzia nazionale Erasmus+ del proprio Paese; alcune azioni sono gestite dall'Agenzia esecutiva europea per l'istruzione e la cultura (EACEA).",
-    "presentazione": "Candidatura entro le 17:00 (ora di Bruxelles) del 12 maggio 2027, secondo le modalità della Guida al programma 2027."
-  },
-  {
     "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 03/2026 - Neoassunti",
-    "scadenza": "28 mag 2027",
+    "scadenza": "30 apr 2027",
     "stato": "Aperto",
     "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-03-2026-neoassunti/",
     "sintesi": "Avviso a sportello per la formazione continua dei neoassunti.",
@@ -225,7 +202,7 @@
     "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 04/2026 - Voucher Azienda",
-    "scadenza": "28 mag 2027",
+    "scadenza": "30 apr 2027",
     "stato": "Aperto",
     "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-04-2026-voucher-azienda/",
     "sintesi": "Voucher a sportello per la formazione continua dei dipendenti.",
@@ -237,7 +214,7 @@
     "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 05/2026 - Studi Professionali",
-    "scadenza": "28 mag 2027",
+    "scadenza": "30 apr 2027",
     "stato": "Aperto",
     "link": "https://www.fonarcom.it/strumenti/avvisi-voucher/avviso-per-studi-professionali/avviso-05-2026-studi-professionali/",
     "sintesi": "Avviso a sportello per la formazione continua negli studi professionali.",
@@ -249,12 +226,23 @@
     "apertura": "15 giu 2026",
     "fondo": "FonARCom",
     "titolo": "Avviso 06/2026 - Voucher Dirigenti",
-    "scadenza": "28 mag 2027",
+    "scadenza": "30 apr 2027",
     "stato": "Aperto",
     "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-06-2026-voucher-dirigenti/",
     "sintesi": "Voucher per la formazione continua dei dirigenti, a sportello fino ad esaurimento delle risorse.",
     "dotazione": "500.000,00 €",
     "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
+  },
+  {
+    "apertura": "18 nov 2026",
+    "fondo": "Erasmus+",
+    "titolo": "Invito 2027 EAC/A11/2026 - Sviluppo delle capacità nella formazione professionale",
+    "scadenza": "12 mag 2027",
+    "stato": "Aperto",
+    "link": "https://data.europa.eu/eli/C/2026/6148/oj",
+    "sintesi": "Azione dell'invito Erasmus+ 2027 (EAC/A11/2026), pubblicato nella Gazzetta ufficiale dell'Unione europea del 18 novembre 2026 con una dotazione complessiva stimata di 5,36 miliardi di euro che finanzia progetti di sviluppo delle capacità nel settore della formazione professionale.",
+    "destinatari": "Organizzazioni attive nell'istruzione, nella formazione, nella gioventù e nello sport. Per la maggior parte delle azioni la candidatura si presenta all'Agenzia nazionale Erasmus+ del proprio Paese; alcune azioni sono gestite dall'Agenzia esecutiva europea per l'istruzione e la cultura (EACEA).",
+    "presentazione": "Candidatura entro le 17:00 (ora di Bruxelles) del 12 maggio 2027, secondo le modalità della Guida al programma 2027."
   },
   {
     "apertura": "18 nov 2026",
@@ -331,7 +319,7 @@
     "apertura": "18 gen 2027",
     "fondo": "FonARCom",
     "titolo": "Avviso 09/2026 - Forma e Ricolloca",
-    "scadenza": "30 giu 2027",
+    "scadenza": "28 mag 2027",
     "stato": "In apertura",
     "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-09-2026-forma-e-ricolloca/",
     "sintesi": "Avviso a sportello per Piani Quadro di formazione finalizzati all'inserimento e al reinserimento lavorativo, con obbligo di assunzione per almeno l'80% dei discenti destinatari della formazione. Approvato dal CdA il 25 novembre 2026 e pubblicato nella GU n. 143 del 14 dicembre 2026.",
@@ -352,6 +340,18 @@
     "dotazione": "3.000.000,00 €, ripartiti in due sportelli da 1.500.000,00 €",
     "contributo": "Massimo 15.000 € per piano, con progetti da 8 a 40 ore e da 4 a 20 allievi, rendicontati a unità di costo standard di 23 € ora/allievo in presenza e 22 € in FAD sincrona; ogni ente attuatore può presentare piani per non più di 60.000 € per sportello. Regimi de minimis o Regolamento (UE) n. 651/2014 con cofinanziamento.",
     "presentazione": "Primo sportello: apertura l'11 febbraio 2027, richiesta di condivisione alle Parti sociali via mail-PEC entro il 2 marzo 2027 (salvo presenza di RSU o RSA) e presentazione sulla piattaforma del Fondo entro le 17:00 del 17 marzo 2027. Secondo sportello: apertura il 2 settembre, condivisione entro il 21 settembre e presentazione entro le 17:00 del 6 ottobre 2027."
+  },
+  {
+    "apertura": "01 mar 2027",
+    "fondo": "FonARCom",
+    "titolo": "Avviso 02/2026 - Generalista UCS (III Finestra)",
+    "scadenza": "01 apr 2027",
+    "stato": "In apertura",
+    "link": "https://www.fonarcom.it/strumenti/avviso-generale/avviso-02-2026-generalista-ucs/",
+    "sintesi": "Avviso generalista per il finanziamento di piani di formazione continua con rendicontazione a unità di costo standard, articolato in tre finestre. La seconda finestra non è più utilizzabile, perché il termine per il parere delle Parti Sociali è scaduto il 26 novembre 2026; la terza sarà pubblicata il 1° marzo 2027.",
+    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
+    "dotazione": "6.500.000,00 € per finestra (19.500.000,00 € complessivi)",
+    "presentazione": "Invio telematico su FARC Interattivo. Terza finestra: richiesta di parere alle Parti Sociali entro le 16:00 del 1° aprile 2027 e presentazione al Fondo entro le 16:00 del 7 maggio 2027."
   },
   {
     "apertura": "12 mar 2027",
