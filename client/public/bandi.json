@@ -1,79 +1,5 @@
 [
   {
-    "apertura": "10 nov 2026",
-    "fondo": "Regione Emilia-Romagna",
-    "titolo": "Operazioni per rafforzare l'orientamento e la formazione al lavoro delle donne vittime di violenza",
-    "scadenza": "15 dic 2026",
-    "stato": "Aperto",
-    "link": "https://formazionelavoro.regione.emilia-romagna.it/leggi-atti-bandi/bandi-regionali/bandi-per-annualita/2026/operazioni-per-rafforzare-lorientamento-e-la-formazione-al-lavoro-delle-donne-vittime-di-violenza",
-    "sintesi": "Invito approvato con DGR n. 1892 del 9 novembre 2026 per un'unica operazione regionale di orientamento, accompagnamento personalizzato e formazione individuale (lingua, informatica, competenze di base) rivolta alle donne vittime di violenza. I tirocini sono esclusi.",
-    "destinatari": "Organismi accreditati per l'ambito Formazione per l'accesso all'occupazione e in possesso dei requisiti aggiuntivi per le persone svantaggiate, anche in partenariato.",
-    "dotazione": "216.000 €",
-    "presentazione": "Candidatura tramite SIFER entro le 12:00 del 15 dicembre 2026, a pena di inammissibilità, con invio di copia via PEC entro il giorno successivo."
-  },
-  {
-    "apertura": "09 dic 2026",
-    "fondo": "Regione Piemonte (FSE+)",
-    "titolo": "Formazione per il Lavoro FSE+ - Annualità 2027-2028-2029",
-    "scadenza": "17 dic 2026",
-    "stato": "Aperto",
-    "link": "https://bandi.regione.piemonte.it/contributi-finanziamenti/formazione-lavoro-fse-annualita-2027-2028-2029",
-    "sintesi": "Avviso per la costituzione del catalogo dell'offerta di Formazione per il Lavoro finanziata dal PR FSE+ per le annualità 2027-2029. È stato approvato con D.D. n. 618 del 2 dicembre 2026, in attuazione della D.G.R. n. 1-3283 dell'11 novembre 2026.",
-    "destinatari": "Operatori della formazione iscritti all'anagrafe regionale degli operatori.",
-    "dotazione": "45.000.000,00 €",
-    "presentazione": "Domanda tramite l'applicativo FLAIDOM sul portale Servizi on line della Regione, dalle 9:00 del 9 dicembre alle 12:00 del 17 dicembre 2026."
-  },
-  {
-    "apertura": "03 mar 2026",
-    "fondo": "Fondir",
-    "titolo": "Avviso 1/2026 - Comparto Creditizio-Finanziario, Assicurativo",
-    "scadenza": "17 dic 2026",
-    "stato": "Aperto",
-    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-12026-comparto-creditizio-finanziario-assicurativo",
-    "sintesi": "Interventi di formazione continua per i dirigenti delle imprese del comparto creditizio-finanziario e assicurativo aderenti a Fondir.",
-    "destinatari": "Aziende aderenti a Fondir del comparto creditizio-finanziario e assicurativo e i loro dirigenti.",
-    "dotazione": "12.060.892 €",
-    "contributo": "Massimale di 15.000 € per ciascun dirigente.",
-    "presentazione": "Piani formativi presentabili sulla piattaforma UnicaFondir con scadenze mensili dal 3 marzo al 17 dicembre 2026."
-  },
-  {
-    "apertura": "Aperto",
-    "fondo": "Fondir",
-    "titolo": "Avviso 3/2026 - Accesso alla Bacheca di iniziative di formazione continua per i dirigenti (Creditizio-Finanziario, Assicurativo)",
-    "scadenza": "17 dic 2026",
-    "stato": "Aperto",
-    "link": "https://www.fondir.it/index.php/fondo-trasparente/avvisi/avviso-32026-e-avviso-42026-richieste-iniziative-bacheca",
-    "sintesi": "Bacheca di iniziative di alta formazione per i dirigenti (percorsi one to one, seminari, convegni, workshop, master), selezionate tra le proposte di università, enti di formazione e business school.",
-    "destinatari": "Aziende iscritte a Fondir del comparto creditizio-finanziario e assicurativo.",
-    "dotazione": "12.060.892 €",
-    "presentazione": "Scelta dell'iniziativa in Bacheca e richiesta di contributo online sulla Piattaforma UnicaFondir; avviso prorogato al 17 dicembre 2026."
-  },
-  {
-    "apertura": "03 mar 2026",
-    "fondo": "Fondir",
-    "titolo": "Avviso Open Voucher 5/2026 - Settori Creditizio-Finanziario, Assicurativo",
-    "scadenza": "17 dic 2026",
-    "stato": "Aperto",
-    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-open-voucher-52026-settori-creditizio-finanziario-assicurativo",
-    "sintesi": "Voucher per piani individuali di formazione dei dirigenti, con prenotazione delle risorse per corsi individuali.",
-    "destinatari": "Imprese o gruppi di imprese aderenti a Fondir dei settori creditizio-finanziario e assicurativo, per i propri dirigenti.",
-    "dotazione": "7.000.000 €",
-    "contributo": "Il plafond non può superare l'80% dei contributi versati al Fondo nel triennio 2022-2024; cofinanziamento obbligatorio, aiuti nel rispetto del Regolamento (UE) n. 651/2014.",
-    "presentazione": "Richiesta online sulla piattaforma UnicaFondir con firma digitale, dalle 10:00 del 3 marzo alle 17:00 del 17 dicembre 2026; attività da concludere entro 13 mesi dall'inoltro."
-  },
-  {
-    "apertura": "01 apr 2025",
-    "fondo": "FonARCom",
-    "titolo": "Avviso 02/2025 - Dirigenti",
-    "scadenza": "18 dic 2026",
-    "stato": "Aperto",
-    "link": "https://www.fonarcom.it/strumenti/avviso-per-dirigenti/avviso-02-2025-dirigenti/",
-    "sintesi": "Avviso a sportello per il finanziamento di piani di formazione continua rivolti ai dirigenti delle aziende aderenti a FonARCom. Il piano va prima condiviso con le Parti Sociali e poi trasmesso al Fondo.",
-    "destinatari": "Aziende aderenti a FonARCom, ubicate su tutto il territorio nazionale.",
-    "dotazione": "1.000.000,00 €",
-    "presentazione": "Sportello su FARC Interattivo. Invio alle Parti Sociali per il parere entro le 16:00 del 18 novembre 2026; trasmissione al Fondo dei piani condivisi entro le 16:00 del 18 dicembre 2026."
-  },
-  {
     "apertura": "25 set 2025",
     "fondo": "Regione Lombardia (FSE+)",
     "titolo": "Avviso Formazione continua FSE+ 2021-2027 – terza edizione",
@@ -117,11 +43,61 @@
     "scadenza": "19 gen 2027",
     "stato": "Aperto",
     "link": "https://europa.provincia.bz.it/it/bandi-e-avvisi/6-avviso-priorita-2-istruzione-e-formazione-obiettivo-specifico-f",
-    "sintesi": "Interventi di educazione permanente per adulti per le annualità 2026-2028, con formazione permanente e upskilling sui temi della mediazione interculturale e della formazione dei formatori per adulti. L'avviso è stato approvato con decreto n. 19107 del 2 novembre 2026.",
+    "sintesi": "Interventi di educazione permanente per adulti per le annualità 2026-2028, con formazione permanente e upskilling sui temi della mediazione interculturale e della formazione dei formatori per adulti. L'avviso è stato approvato con decreto n. 19107 del 2 novembre 2026 e rettificato, per le modalità di adesione e iscrizione agli interventi, con decreto n. 23660 del 14 dicembre 2026.",
     "destinatari": "Enti di formazione accreditati FSE o che hanno presentato domanda di accreditamento entro la scadenza dell'avviso, singolarmente o in partenariato.",
     "dotazione": "6.000.000,00 €",
     "contributo": "Contributo calcolato per progetto in base a tariffe orarie, da 76,80 € a 153,60 € per ora di formazione secondo la fascia, a cui si aggiungono 0,84 € per ora-allievo.",
     "presentazione": "Domanda online all'Autorità di Gestione sul sistema coheMON entro le 12:00 del 19 gennaio 2027."
+  },
+  {
+    "apertura": "03 mar 2026",
+    "fondo": "Fondir",
+    "titolo": "Avviso 1/2026 - Comparto Creditizio-Finanziario, Assicurativo",
+    "scadenza": "20 gen 2027",
+    "stato": "Aperto",
+    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-12026-comparto-creditizio-finanziario-assicurativo",
+    "sintesi": "Interventi di formazione continua per i dirigenti delle imprese del comparto creditizio-finanziario e assicurativo aderenti a Fondir.",
+    "destinatari": "Aziende aderenti a Fondir del comparto creditizio-finanziario e assicurativo e i loro dirigenti.",
+    "dotazione": "12.060.892 €",
+    "contributo": "Massimale di 15.000 € per ciascun dirigente.",
+    "presentazione": "Piani formativi presentabili sulla piattaforma UnicaFondir con scadenze mensili dal 3 marzo 2026; con la Circolare 8/2026 l'ultima scadenza è prorogata alle 17:00 del 20 gennaio 2027."
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Fondir",
+    "titolo": "Avviso 3/2026 - Accesso alla Bacheca di iniziative di formazione continua per i dirigenti (Creditizio-Finanziario, Assicurativo)",
+    "scadenza": "20 gen 2027",
+    "stato": "Aperto",
+    "link": "https://www.fondir.it/index.php/fondo-trasparente/avvisi/avviso-32026-e-avviso-42026-richieste-iniziative-bacheca",
+    "sintesi": "Bacheca di iniziative di alta formazione per i dirigenti (percorsi one to one, seminari, convegni, workshop, master), selezionate tra le proposte di università, enti di formazione e business school.",
+    "destinatari": "Aziende iscritte a Fondir del comparto creditizio-finanziario e assicurativo.",
+    "dotazione": "12.060.892 €",
+    "presentazione": "Scelta dell'iniziativa in Bacheca e richiesta di contributo online sulla Piattaforma UnicaFondir; con la Circolare 8/2026 il termine è prorogato alle 17:00 del 20 gennaio 2027."
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Regione Valle d'Aosta",
+    "titolo": "Avviso pubblico 26AG - Finanziamento di un percorso di qualifica nell'ambito dell'artigianato di tradizione",
+    "scadenza": "20 gen 2027",
+    "stato": "Aperto",
+    "link": "https://new.regione.vda.it/europa/bandi/avviso-pubblico-26ag-finanziamento-di-un-percorso-di-qualifica-nell-ambito-dell-artigianato-di-tradizione",
+    "sintesi": "Finanziamento di un percorso di qualifica di III livello EQF per Operatore dell'artigianato valdostano, con indirizzi in ceramica, cuoio e pelletteria, ferro, tessuti, legno e vannerie, scultura in legno. L'avviso è stato approvato con delibera n. 1397 del 20 novembre 2026.",
+    "destinatari": "Proponenti: organismi di formazione accreditati o in fase di accreditamento, anche raggruppati. Destinatari: persone tra i 18 e i 50 anni non compiuti all'avvio del corso, indipendentemente dalla condizione occupazionale.",
+    "dotazione": "400.000,00 € (importo massimo)",
+    "presentazione": "Presentazione delle proposte entro le 12:00 del 20 gennaio 2027."
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Fon.Ter",
+    "titolo": "Avviso N. 3/2026 Fast Neo",
+    "scadenza": "29 gen 2027",
+    "stato": "Aperto",
+    "link": "https://www.fonter.it/notice/avviso-n-3-2026-fast-neo",
+    "sintesi": "Percorsi formativi Kit, cioè corsi brevi predefiniti nel Catalogo Corsi Kit allegato all'avviso, per le aziende che aderiscono a Fon.Ter per la prima volta; il finanziamento procede per sessioni fino a esaurimento delle risorse, in ordine cronologico di salvataggio in piattaforma.",
+    "destinatari": "Domande presentate esclusivamente da enti di formazione accreditati presso una Regione per la formazione continua o certificati UNI EN ISO 9001:2015, con i requisiti dell'avviso. Beneficiarie le aziende neo-aderenti dal 1° maggio 2026 (o riaderenti dopo almeno 12 mesi di revoca), per i propri dipendenti.",
+    "dotazione": "500.000,00 €",
+    "contributo": "Massimale per azienda crescente con l'organico, da 800 € per un dipendente a 16.000 € oltre 500 dipendenti; al massimo quattro kit per dipendente e un solo contributo per azienda, con obbligo di mantenere l'adesione per almeno 36 mesi.",
+    "presentazione": "Terza sessione: salvataggio del formulario in piattaforma entro le 23:59 del 29 gennaio 2027 e invio della documentazione entro le 23:59 del 5 febbraio 2027. Serve l'accordo sindacale aziendale o territoriale; al 21 dicembre 2026 la piattaforma risulta di prossima attivazione."
   },
   {
     "apertura": "01 dic 2026",
@@ -134,6 +110,32 @@
     "destinatari": "Organismi pubblici e privati con sede legale nell'Unione europea, in possesso dei requisiti previsti dall'avviso.",
     "dotazione": "1.960.000,00 €, di cui 30.000,00 € per l'accessibilità dei partecipanti con disabilità",
     "presentazione": "Procedura online su fseattuatori.provincia.tn.it con CIE o SPID di livello 2 e marca da bollo da 16 €, dalle 12:00 del 1° dicembre 2026 alle 12:00 del 2 febbraio 2027."
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Fon.Ter",
+    "titolo": "Avviso N. 5/2026 Voucher",
+    "scadenza": "12 feb 2027",
+    "stato": "Aperto",
+    "link": "https://www.fonter.it/notice/avviso-n-5-2026-voucher",
+    "sintesi": "Voucher per percorsi formativi individuali a domanda libera, con la possibilità di aggiungere il servizio di individuazione e validazione delle competenze; la certificazione è esclusa. Approvato con deliberazione del CdA n. 1 del 15 dicembre 2026 e pubblicato il 17 dicembre 2026.",
+    "destinatari": "La domanda la presenta il lavoratore, dipendente di un'azienda aderente a Fon.Ter. Il corso deve essere erogato da un ente accreditato a Fon.Ter, da un'università, da un'academy aziendale o business school accreditata o da un'agenzia formativa con certificazione di qualità riconosciuta; il servizio di individuazione e validazione spetta solo ai soggetti titolati inseriti nell'elenco del Fondo.",
+    "dotazione": "1.000.000,00 €, ripartiti tra Nord (333.300 €), Centro (333.300 €) e Sud e Isole (333.400 €)",
+    "contributo": "Fino a 1.500 € IVA esclusa per i corsi di formazione base, standard e alta formazione e fino a 5.000 € per i master universitari, al netto del cofinanziamento; il servizio di individuazione e validazione è riconosciuto a 39,94 € per ora e per utente.",
+    "presentazione": "Prima sessione: validazione del formulario in piattaforma entro le 23:59 del 12 febbraio 2027 e invio della documentazione entro le 23:59 del 19 febbraio 2027. Al 21 dicembre 2026 la piattaforma e la modulistica risultano di prossima pubblicazione."
+  },
+  {
+    "apertura": "03 mar 2026",
+    "fondo": "Fondir",
+    "titolo": "Avviso Open Voucher 5/2026 - Settori Creditizio-Finanziario, Assicurativo",
+    "scadenza": "15 feb 2027",
+    "stato": "Aperto",
+    "link": "https://www.fondir.it/fondo-trasparente/avvisi/avviso-open-voucher-52026-settori-creditizio-finanziario-assicurativo",
+    "sintesi": "Voucher per piani individuali di formazione dei dirigenti, con prenotazione delle risorse per corsi individuali.",
+    "destinatari": "Imprese o gruppi di imprese aderenti a Fondir dei settori creditizio-finanziario e assicurativo, per i propri dirigenti.",
+    "dotazione": "7.000.000 €",
+    "contributo": "Il plafond non può superare l'80% dei contributi versati al Fondo nel triennio 2022-2024; cofinanziamento obbligatorio, aiuti nel rispetto del Regolamento (UE) n. 651/2014.",
+    "presentazione": "Richiesta online sulla piattaforma UnicaFondir con firma digitale, dalle 10:00 del 3 marzo 2026; con la Circolare 10/2026 del 17 dicembre 2026 il termine di presentazione è prorogato alle 17:00 del 15 febbraio 2027. Le attività vanno concluse entro 13 mesi dall'inoltro e rendicontate entro 60 giorni dalla fine del piano."
   },
   {
     "apertura": "18 nov 2026",
@@ -153,9 +155,11 @@
     "scadenza": "26 feb 2027",
     "stato": "Aperto",
     "link": "https://www.fondoforte.it/avviso-2-25/",
-    "sintesi": "Avviso For.Te. per piani di formazione legati alle politiche attive, con presentazione a sportello.",
-    "dotazione": "8.000.000,00 €",
-    "presentazione": "A sportello dal 22 ottobre 2025 al 26 febbraio 2027."
+    "sintesi": "Piani formativi aziendali o pluriaziendali (fino a cinque aziende) per la formazione di disoccupati e inoccupati in vista della loro assunzione, rendicontati a costi standard. Il piano dura al massimo sette mesi dalla notifica del finanziamento.",
+    "destinatari": "Proponenti: aziende aderenti a For.Te., consorzi e gruppi di imprese tramite la capogruppo, ed enti formativi in possesso dei requisiti dell'avviso. Destinatari: disoccupati e inoccupati, compresi i titolari di protezione internazionale o temporanea, e lavoratori assunti nei sei mesi precedenti che erano disoccupati con DID.",
+    "dotazione": "18.000.000,00 € (8.000.000,00 € iniziali e 10.000.000,00 € di ulteriore stanziamento disposto dal CdA del 18 maggio 2026)",
+    "contributo": "Finanziamento massimo per piano tra 20.000 € e 100.000 € in base alla classe dimensionale dell'azienda.",
+    "presentazione": "Presentazione a sportello dal 22 ottobre 2025 fino al 26 febbraio 2027, secondo la pagina dell'avviso, salvo esaurimento delle risorse; il testo originario fissava il termine al 22 settembre 2026, poi superato."
   },
   {
     "apertura": "18 nov 2026",
@@ -167,6 +171,32 @@
     "sintesi": "Azione chiave 2 dell'invito Erasmus+ 2027 (EAC/A11/2026), pubblicato nella Gazzetta ufficiale dell'Unione europea del 18 novembre 2026 con una dotazione complessiva stimata di 5,36 miliardi di euro: finanzia partenariati di cooperazione e partenariati su piccola scala tra organizzazioni attive nell'istruzione, nella formazione e nella gioventù.",
     "destinatari": "Organizzazioni attive nell'istruzione, nella formazione, nella gioventù e nello sport. Per la maggior parte delle azioni la candidatura si presenta all'Agenzia nazionale Erasmus+ del proprio Paese; alcune azioni sono gestite dall'Agenzia esecutiva europea per l'istruzione e la cultura (EACEA).",
     "presentazione": "Candidatura entro le 12:00 (ora di Bruxelles) del 9 marzo 2027; per i partenariati di cooperazione presentati da ONG europee il termine è alle 17:00 dello stesso giorno. Modalità secondo la Guida al programma 2027."
+  },
+  {
+    "apertura": "15 dic 2026",
+    "fondo": "FonARCom",
+    "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
+    "scadenza": "24 mar 2027",
+    "stato": "Aperto",
+    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/",
+    "sintesi": "Avviso tematico Diginnova Agile per il finanziamento della formazione continua, a sportello su due finestre. La presentazione su FARC Interattivo è aperta dalle 9:00 del 15 dicembre 2026.",
+    "destinatari": "Proponenti: aziende aderenti per i propri dipendenti, enti di formazione accreditati iscritti all'Albo FonARCom, titolari di Sistema di Imprese o di Conto Formazione, ATS tra enti accreditati. Il soggetto attuatore deve essere tra i Soggetti Titolati ai sensi del Regolamento IVC di FonARCom o coinvolgerne uno come partner. Destinatari: dipendenti delle aziende aderenti.",
+    "dotazione": "10.000.000,00 €",
+    "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
+    "presentazione": "Prima finestra: parere delle Parti Sociali entro le 16:00 del 22 febbraio 2027, chiusura entro le 16:00 del 24 marzo 2027. Seconda finestra: 23 aprile e 28 maggio 2027."
+  },
+  {
+    "apertura": "03 mar 2025",
+    "fondo": "Provincia autonoma di Trento (FSE+)",
+    "titolo": "Presentazione di progetti per realizzare percorsi di formazione continua",
+    "scadenza": "30 apr 2027",
+    "stato": "Aperto",
+    "link": "https://www.provincia.tn.it/Servizi/Presentazione-di-progetti-per-realizzare-percorsi-di-formazione-continua",
+    "sintesi": "Contributi per progetti di formazione continua aziendale legati ai cambiamenti tecnologici, ambientali e socio-sanitari e ai piani formativi di aziende in crisi (intervento 5.1.4B del Programma FSE+). L'avviso è stato approvato con deliberazione n. 2230 del 23 dicembre 2024 e modificato da ultimo con deliberazione n. 1752 del 6 novembre 2026, che ha aumentato le risorse.",
+    "destinatari": "Imprese iscritte alla Camera di Commercio, enti del Terzo Settore che svolgono attività economica, liberi professionisti e lavoratori autonomi, per lavoratori, titolari, soci e collaboratori con sede operativa in Trentino.",
+    "dotazione": "9.100.000,00 €",
+    "contributo": "Contributo massimo per progetto di 50.000 € per micro e piccole imprese, 100.000 € per le medie e 200.000 € per le grandi; progetti da 30 a 600 ore, da realizzare entro 14 mesi.",
+    "presentazione": "Domanda online sulla procedura Presentazione e gestione interventi formativi (fseattuatori.provincia.tn.it), con marca da bollo, dalle 12:30 del 3 marzo 2025 alle 12:30 del 30 aprile 2027, salvo esaurimento anticipato delle risorse; valutazione a cadenza bimestrale."
   },
   {
     "apertura": "18 nov 2026",
@@ -227,19 +257,6 @@
     "presentazione": "Sportello su FARC: parere delle Parti Sociali entro le 16:00 del 30 aprile 2027; chiusura entro le 16:00 del 28 maggio 2027."
   },
   {
-    "apertura": "Aperto",
-    "fondo": "Regione Toscana (FSE+)",
-    "titolo": "Sicurezza e salute nei luoghi di lavoro, il bando 2026 per il finanziamento della formazione aggiuntiva",
-    "scadenza": "30 giu 2027",
-    "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/sicurezza-e-salute-nei-luoghi-di-lavoro-il-bando-2026-per-il-finanziamento-della-formazione-aggiuntiva",
-    "sintesi": "Finanziamento di formazione aggiuntiva in materia di sicurezza e salute nei luoghi di lavoro, integrativa rispetto a quella obbligatoria per legge; non è ammessa la formazione generale.",
-    "destinatari": "Proponenti: agenzie formative, da sole o in partenariato con imprese, ATI/ATS, reti e consorzi. Destinatari: lavoratrici e lavoratori (anche in ammortizzatori sociali), titolari, amministratori, soci di cooperativa e coadiuvanti familiari; massimo 25 per edizione.",
-    "dotazione": "2.000.000 €",
-    "contributo": "Contributo pubblico per progetto tra 15.000 € e 120.000 €.",
-    "presentazione": "Procedura online a sportello fino alle 12:00 del 30 giugno 2027, salvo esaurimento anticipato delle risorse."
-  },
-  {
     "apertura": "18 nov 2026",
     "fondo": "Erasmus+",
     "titolo": "Invito 2027 EAC/A11/2026 - Alleanze per l'innovazione",
@@ -262,25 +279,15 @@
     "presentazione": "Candidatura entro le 17:00 (ora di Bruxelles) del 16 settembre 2027, secondo le modalità della Guida al programma 2027."
   },
   {
-    "apertura": "01 ott 2025",
-    "fondo": "Regione Toscana (FSE+)",
-    "titolo": "Avviso pubblico 2025 per la formazione del Catalogo dell'offerta formativa \"just in time\"",
-    "scadenza": "31 dic 2027",
-    "stato": "Aperto",
-    "link": "https://www.regione.toscana.it/-/avviso-pubblico-2025-per-la-formazione-del-catalogo-dell-offerta-formativa-just-in-time-",
-    "sintesi": "Selezione degli enti formativi da inserire nel Catalogo dell'offerta formativa just in time, utilizzabile attraverso voucher formativi; il Catalogo è aggiornato ogni mese.",
-    "destinatari": "Enti formativi in possesso dei requisiti previsti dall'avviso.",
-    "presentazione": "Domanda online con il formulario \"Catalogo dell'offerta formativa just in time\" su servizi.toscana.it, soggetta a bollo; scadenze mensili l'ultimo giorno di ogni mese, fino al 31 dicembre 2027."
-  },
-  {
     "apertura": "Aperto",
-    "fondo": "For.Te.",
-    "titolo": "Avviso 1/26 - Catalogo Nazionale di Formazione Continua (C.N.F.C.)",
-    "scadenza": "fino esaurimento risorse",
+    "fondo": "Regione Valle d'Aosta (FSE+)",
+    "titolo": "Avviso 26AC - Iniziative formative finalizzate all'occupabilità 2026-2028",
+    "scadenza": "29 giu 2028",
     "stato": "Aperto",
-    "link": "https://www.fondoforte.it/catalogo-c-n-f-c-invito-1-26-e-avviso-1-26/",
-    "sintesi": "Catalogo Nazionale di Formazione Continua di For.Te., comprensivo dei servizi di individuazione e validazione delle competenze previsti dal DM 115 del 9 luglio 2024.",
-    "dotazione": "76.236.000,00 €"
+    "link": "https://new.regione.vda.it/europa/bandi/avviso-26ac-iniziative-formative-finalizzate-all-occupabilita-2026-2028",
+    "sintesi": "Percorsi formativi per qualifiche di III livello EQF, moduli brevi per abilitazioni e patentini, anche in materia di salute e sicurezza, e formazione sulle competenze di base, linguistiche e digitali.",
+    "destinatari": "Proponenti: organismi di formazione accreditati. Destinatari: persone in possesso dei requisiti dell'avviso, indipendentemente dalla condizione occupazionale.",
+    "dotazione": "3.000.000,00 €"
   },
   {
     "apertura": "08 gen 2026",
@@ -292,7 +299,20 @@
     "sintesi": "Training voucher di Fondoprofessioni: rimborso allo studio o all'azienda della quota di partecipazione ai corsi disponibili a catalogo.",
     "destinatari": "Studi e aziende aderenti a Fondoprofessioni, registrati sulla piattaforma; piani presentati e rendicontati dagli enti attuatori titolari di cataloghi accreditati.",
     "dotazione": "2.500.000 € (dopo l'incremento di 500.000 € deliberato il 21 ottobre 2026)",
-    "presentazione": "Domanda sulla piattaforma informatica di Fondoprofessioni, secondo la Guida Operativa Ente Proponente, fino ad esaurimento delle risorse."
+    "presentazione": "Domanda sulla piattaforma informatica di Fondoprofessioni, secondo la Guida Operativa Ente Proponente, fino ad esaurimento delle risorse. Le richieste di accreditamento dei cataloghi formativi e di integrazione dei corsi si possono inviare dal 4 al 13 gennaio 2027."
+  },
+  {
+    "apertura": "Aperto",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 02/27 - Training voucher",
+    "scadenza": "fino esaurimento risorse",
+    "stato": "Aperto",
+    "link": "https://www.fondoprofessioni.it/avvisi/training-voucher-2027/",
+    "sintesi": "Contributo agli studi e alle aziende per la partecipazione dei dipendenti ai corsi dei cataloghi formativi accreditati presso Fondoprofessioni, in presenza o a distanza, con attestazione finale degli apprendimenti. Approvato il 16 dicembre 2026; l'assegnazione è a sportello.",
+    "destinatari": "Proponente e beneficiario è lo studio o l'azienda aderente; la domanda è trasmessa dall'ente titolare del catalogo formativo accreditato. Destinatari: dipendenti a tempo determinato, indeterminato o in apprendistato. Gli studi professionali non possono chiedere contributi per salute e sicurezza, privacy e antiriciclaggio.",
+    "dotazione": "2.000.000,00 €",
+    "contributo": "80% dell'imponibile di ciascun corso, fino a 1.000 € complessivi per proponente, in regime de minimis; l'IVA non è finanziabile.",
+    "presentazione": "Domanda sulla piattaforma del Fondo almeno 7 giorni prima dell'inizio del corso, fino a esaurimento delle risorse. Per entrare nei cataloghi, le richieste di accreditamento e di integrazione dei corsi si inviano dal 4 al 13 gennaio 2027."
   },
   {
     "apertura": "27 apr 2026",
@@ -308,19 +328,6 @@
     "presentazione": "Domande fino ad esaurimento delle risorse, con termini sospesi dal 1° al 31 agosto."
   },
   {
-    "apertura": "15 dic 2026",
-    "fondo": "FonARCom",
-    "titolo": "Avviso 07/2026 - Diginnova Agile (I Finestra)",
-    "scadenza": "24 mar 2027",
-    "stato": "In apertura",
-    "link": "https://www.fonarcom.it/strumenti/avvisi-tematici/avviso-07-2026-diginnova-agile/",
-    "sintesi": "Avviso tematico Diginnova Agile per il finanziamento della formazione continua, a sportello su due finestre. La presentazione su FARC Interattivo apre alle 9:00 del 15 dicembre 2026.",
-    "destinatari": "Proponenti: aziende aderenti per i propri dipendenti, enti di formazione accreditati iscritti all'Albo FonARCom, titolari di Sistema di Imprese o di Conto Formazione, ATS tra enti accreditati. Il soggetto attuatore deve essere tra i Soggetti Titolati ai sensi del Regolamento IVC di FonARCom o coinvolgerne uno come partner. Destinatari: dipendenti delle aziende aderenti.",
-    "dotazione": "10.000.000,00 €",
-    "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
-    "presentazione": "Prima finestra: parere delle Parti Sociali entro le 16:00 del 22 febbraio 2027, chiusura entro le 16:00 del 24 marzo 2027. Seconda finestra: 23 aprile e 28 maggio 2027."
-  },
-  {
     "apertura": "18 gen 2027",
     "fondo": "FonARCom",
     "titolo": "Avviso 09/2026 - Forma e Ricolloca",
@@ -332,5 +339,31 @@
     "dotazione": "2.000.000,00 €",
     "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
     "presentazione": "Sportello su FARC Interattivo dalle 9:00 del 18 gennaio 2027: parere delle Parti Sociali entro le 16:00 del 28 maggio 2027; presentazione al Fondo entro le 16:00 del 30 giugno 2027."
+  },
+  {
+    "apertura": "11 feb 2027",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 01/27 - Piani formativi monoaziendali (1° Sportello)",
+    "scadenza": "17 mar 2027",
+    "stato": "In apertura",
+    "link": "https://www.fondoprofessioni.it/avvisi/piani-formativi-monoaziendali-2027/",
+    "sintesi": "Piani formativi aziendali progettati dall'ente attuatore sulle esigenze del singolo studio o azienda, limitati a dodici ambiti tra cui digitalizzazione, intelligenza artificiale, formazione settoriale, sostenibilità ESG e competenze trasversali. I risultati di apprendimento vanno definiti sul Repertorio delle Qualificazioni (D.M. 115/2024) e ogni progetto si chiude con un attestato di messa in trasparenza o di validazione. Approvato il 16 dicembre 2026, prevede due sportelli.",
+    "destinatari": "Proponente e beneficiario è il singolo studio o azienda aderente a Fondoprofessioni prima della presentazione, con un solo piano approvato per proponente; il piano è progettato, presentato e rendicontato da un ente attuatore accreditato al Fondo. Destinatari: dipendenti a tempo determinato, indeterminato o in apprendistato.",
+    "dotazione": "3.000.000,00 €, ripartiti in due sportelli da 1.500.000,00 €",
+    "contributo": "Massimo 15.000 € per piano, con progetti da 8 a 40 ore e da 4 a 20 allievi, rendicontati a unità di costo standard di 23 € ora/allievo in presenza e 22 € in FAD sincrona; ogni ente attuatore può presentare piani per non più di 60.000 € per sportello. Regimi de minimis o Regolamento (UE) n. 651/2014 con cofinanziamento.",
+    "presentazione": "Primo sportello: apertura l'11 febbraio 2027, richiesta di condivisione alle Parti sociali via mail-PEC entro il 2 marzo 2027 (salvo presenza di RSU o RSA) e presentazione sulla piattaforma del Fondo entro le 17:00 del 17 marzo 2027. Secondo sportello: apertura il 2 settembre, condivisione entro il 21 settembre e presentazione entro le 17:00 del 6 ottobre 2027."
+  },
+  {
+    "apertura": "12 mar 2027",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 04/27 - Piani formativi one to one e per piccoli gruppi (1° Sportello)",
+    "scadenza": "13 apr 2027",
+    "stato": "In apertura",
+    "link": "https://www.fondoprofessioni.it/avvisi/piani-formativi-one-to-one-e-per-piccoli-gruppi-2027/",
+    "sintesi": "Formazione personalizzata in affiancamento e on the job per uno o pochi dipendenti, con priorità ai lavoratori di almeno 55 anni e ai neoassunti; sono escluse la sola aula e la formazione a distanza. Gli obiettivi di apprendimento vanno referenziati al Repertorio delle Qualificazioni (D.M. 115/2024). Approvato il 16 dicembre 2026, prevede quattro sportelli.",
+    "destinatari": "Proponente e beneficiario è lo studio o l'azienda aderente, che si rivolge a un ente attuatore accreditato al Fondo. Destinatari: da 1 a 3 dipendenti a tempo determinato, indeterminato o in apprendistato.",
+    "dotazione": "1.800.000,00 €, ripartiti in quattro sportelli da 450.000,00 €",
+    "contributo": "Massimo 4.000 € per piano e per proponente, con un solo progetto di almeno 16 ore e un costo massimo di 100 € ora/allievo; riconosciuti solo gli allievi con frequenza del 100%. Ogni ente attuatore può presentare piani per non più di 16.000 € per sportello; solo regime de minimis.",
+    "presentazione": "Primo sportello: apertura il 12 marzo 2027, condivisione con le Parti sociali via mail-PEC entro il 29 marzo e presentazione entro le 17:00 del 13 aprile 2027. Sportelli successivi con presentazione entro le 17:00 del 23 giugno, del 15 ottobre e del 15 dicembre 2027."
   }
 ]
