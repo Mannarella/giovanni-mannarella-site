@@ -126,7 +126,7 @@ export default function Servizio({ params }: { params: { slug: string } }) {
                   <div className="space-y-2">
                     <h2 className="text-2xl font-bold text-foreground">Parliamone</h2>
                     <p className="text-sm text-foreground/60 leading-relaxed">
-                      Non serve sapere già quale fondo o avviso fa per te: descrivi la situazione, il resto lo vediamo insieme.
+                      {servizio.modulo?.intro ?? "Non serve sapere già quale fondo o avviso fa per te: descrivi la situazione, il resto lo vediamo insieme."}
                     </p>
                   </div>
                   <div>
@@ -150,7 +150,7 @@ export default function Servizio({ params }: { params: { slug: string } }) {
                       maxLength={2000}
                       value={formData.situazione}
                       onChange={(e) => setFormData({ ...formData, situazione: e.target.value })}
-                      placeholder="Es. siamo 40 dipendenti, aderiamo a un fondo ma non abbiamo mai usato il conto formazione"
+                      placeholder={servizio.modulo?.esempio ?? "Es. siamo 40 dipendenti, aderiamo a un fondo ma non abbiamo mai usato il conto formazione"}
                       className={`${inputClass} resize-y`}
                     />
                   </div>

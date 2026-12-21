@@ -15,6 +15,8 @@ export interface Servizio {
   canali: string[];
   /** Pulsante facoltativo sotto i passaggi della pagina di dettaglio. */
   approfondimento?: { testo: string; href: string };
+  /** Testi del modulo di contatto, se diversi da quelli predefiniti. */
+  modulo?: { intro: string; esempio: string };
 }
 
 const CANALI = ["Fondimpresa", "Fondirigenti", "FonARCom", "Fon.Ter", "For.Te", "FSE+", "Erasmus+", "Programmi UE"];
@@ -121,6 +123,10 @@ export const SERVIZI: Servizio[] = [
     ],
     canali: ["Fondimpresa", "FonARCom", "Fon.Ter", "For.Te", "FSE+", "Erasmus+"],
     approfondimento: { testo: "Hai già visto come lavoro?", href: "/collaborazioni" },
+    modulo: {
+      intro: "Raccontami l'avviso e il cliente: ti rispondo con una prima valutazione.",
+      esempio: "Es. avviso Fondimpresa per un'azienda metalmeccanica di 30 dipendenti, scadenza a marzo",
+    },
   },
 ];
 
