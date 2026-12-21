@@ -302,6 +302,19 @@
     "presentazione": "Domanda sulla piattaforma informatica di Fondoprofessioni, secondo la Guida Operativa Ente Proponente, fino ad esaurimento delle risorse. Le richieste di accreditamento dei cataloghi formativi e di integrazione dei corsi si possono inviare dal 4 al 13 gennaio 2027."
   },
   {
+    "apertura": "Aperto",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 02/27 - Training voucher",
+    "scadenza": "fino esaurimento risorse",
+    "stato": "Aperto",
+    "link": "https://www.fondoprofessioni.it/avvisi/training-voucher-2027/",
+    "sintesi": "Contributo agli studi e alle aziende per la partecipazione dei dipendenti ai corsi dei cataloghi formativi accreditati presso Fondoprofessioni, in presenza o a distanza, con attestazione finale degli apprendimenti. Approvato il 16 dicembre 2026; l'assegnazione è a sportello.",
+    "destinatari": "Proponente e beneficiario è lo studio o l'azienda aderente; la domanda è trasmessa dall'ente titolare del catalogo formativo accreditato. Destinatari: dipendenti a tempo determinato, indeterminato o in apprendistato. Gli studi professionali non possono chiedere contributi per salute e sicurezza, privacy e antiriciclaggio.",
+    "dotazione": "2.000.000,00 €",
+    "contributo": "80% dell'imponibile di ciascun corso, fino a 1.000 € complessivi per proponente, in regime de minimis; l'IVA non è finanziabile.",
+    "presentazione": "Domanda sulla piattaforma del Fondo almeno 7 giorni prima dell'inizio del corso, fino a esaurimento delle risorse. Per entrare nei cataloghi, le richieste di accreditamento e di integrazione dei corsi si inviano dal 4 al 13 gennaio 2027."
+  },
+  {
     "apertura": "27 apr 2026",
     "fondo": "Regione Calabria (FSE+)",
     "titolo": "Oikos Calabria",
@@ -326,5 +339,31 @@
     "dotazione": "2.000.000,00 €",
     "contributo": "Contributo per Piano da 5.000 € a 150.000 €; massimo 300.000 € per singolo soggetto proponente delle tipologie 2, 3 e 5.",
     "presentazione": "Sportello su FARC Interattivo dalle 9:00 del 18 gennaio 2027: parere delle Parti Sociali entro le 16:00 del 28 maggio 2027; presentazione al Fondo entro le 16:00 del 30 giugno 2027."
+  },
+  {
+    "apertura": "11 feb 2027",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 01/27 - Piani formativi monoaziendali (1° Sportello)",
+    "scadenza": "17 mar 2027",
+    "stato": "In apertura",
+    "link": "https://www.fondoprofessioni.it/avvisi/piani-formativi-monoaziendali-2027/",
+    "sintesi": "Piani formativi aziendali progettati dall'ente attuatore sulle esigenze del singolo studio o azienda, limitati a dodici ambiti tra cui digitalizzazione, intelligenza artificiale, formazione settoriale, sostenibilità ESG e competenze trasversali. I risultati di apprendimento vanno definiti sul Repertorio delle Qualificazioni (D.M. 115/2024) e ogni progetto si chiude con un attestato di messa in trasparenza o di validazione. Approvato il 16 dicembre 2026, prevede due sportelli.",
+    "destinatari": "Proponente e beneficiario è il singolo studio o azienda aderente a Fondoprofessioni prima della presentazione, con un solo piano approvato per proponente; il piano è progettato, presentato e rendicontato da un ente attuatore accreditato al Fondo. Destinatari: dipendenti a tempo determinato, indeterminato o in apprendistato.",
+    "dotazione": "3.000.000,00 €, ripartiti in due sportelli da 1.500.000,00 €",
+    "contributo": "Massimo 15.000 € per piano, con progetti da 8 a 40 ore e da 4 a 20 allievi, rendicontati a unità di costo standard di 23 € ora/allievo in presenza e 22 € in FAD sincrona; ogni ente attuatore può presentare piani per non più di 60.000 € per sportello. Regimi de minimis o Regolamento (UE) n. 651/2014 con cofinanziamento.",
+    "presentazione": "Primo sportello: apertura l'11 febbraio 2027, richiesta di condivisione alle Parti sociali via mail-PEC entro il 2 marzo 2027 (salvo presenza di RSU o RSA) e presentazione sulla piattaforma del Fondo entro le 17:00 del 17 marzo 2027. Secondo sportello: apertura il 2 settembre, condivisione entro il 21 settembre e presentazione entro le 17:00 del 6 ottobre 2027."
+  },
+  {
+    "apertura": "12 mar 2027",
+    "fondo": "Fondoprofessioni",
+    "titolo": "Avviso 04/27 - Piani formativi one to one e per piccoli gruppi (1° Sportello)",
+    "scadenza": "13 apr 2027",
+    "stato": "In apertura",
+    "link": "https://www.fondoprofessioni.it/avvisi/piani-formativi-one-to-one-e-per-piccoli-gruppi-2027/",
+    "sintesi": "Formazione personalizzata in affiancamento e on the job per uno o pochi dipendenti, con priorità ai lavoratori di almeno 55 anni e ai neoassunti; sono escluse la sola aula e la formazione a distanza. Gli obiettivi di apprendimento vanno referenziati al Repertorio delle Qualificazioni (D.M. 115/2024). Approvato il 16 dicembre 2026, prevede quattro sportelli.",
+    "destinatari": "Proponente e beneficiario è lo studio o l'azienda aderente, che si rivolge a un ente attuatore accreditato al Fondo. Destinatari: da 1 a 3 dipendenti a tempo determinato, indeterminato o in apprendistato.",
+    "dotazione": "1.800.000,00 €, ripartiti in quattro sportelli da 450.000,00 €",
+    "contributo": "Massimo 4.000 € per piano e per proponente, con un solo progetto di almeno 16 ore e un costo massimo di 100 € ora/allievo; riconosciuti solo gli allievi con frequenza del 100%. Ogni ente attuatore può presentare piani per non più di 16.000 € per sportello; solo regime de minimis.",
+    "presentazione": "Primo sportello: apertura il 12 marzo 2027, condivisione con le Parti sociali via mail-PEC entro il 29 marzo e presentazione entro le 17:00 del 13 aprile 2027. Sportelli successivi con presentazione entro le 17:00 del 23 giugno, del 15 ottobre e del 15 dicembre 2027."
   }
 ]
