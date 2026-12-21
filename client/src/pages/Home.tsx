@@ -477,7 +477,7 @@ export default function Home() {
                 <span className="text-xs font-semibold tracking-wider uppercase text-primary">Per enti di formazione e società di consulenza</span>
                 <h3 className="text-2xl font-bold text-foreground">{servizioEnti.titolo}</h3>
                 <p className="text-foreground/70 leading-relaxed">
-                  Scrivo e presento piani e progetti a vostro nome quando avvisi e call da presidiare superano le forze interne, con un incarico per ciascun progetto.
+                  Affianco enti di formazione e società di consulenza con competenza progettuale specialistica su fondi interprofessionali, avvisi regionali e programmi europei: dall'analisi dei fabbisogni al piano pronto per la presentazione, con un incarico specifico per ciascun progetto.
                 </p>
               </div>
               <a href={`/servizi/${servizioEnti.slug}`}>
