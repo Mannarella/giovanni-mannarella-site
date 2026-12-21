@@ -109,11 +109,11 @@ export const SERVIZI: Servizio[] = [
     etichetta: "Per enti e consulenti",
     titolo: "Progettista esterno per enti",
     lead: "Per enti di formazione e società di consulenza: scrivo e presento piani e progetti a vostro nome quando avvisi e call da presidiare superano le forze interne.",
-    cosaRicevi: "Piani e progetti scritti e presentati per i vostri clienti, a progetto o in collaborazione continuativa.",
+    cosaRicevi: "Piani e progetti scritti e presentati per i vostri clienti, con un incarico per ciascun progetto.",
     perChi:
       "Enti di formazione e società di consulenza che hanno più avvisi, call e clienti da seguire di quanti ne riesca a gestire lo staff interno.",
     consegna:
-      "Piani e progetti scritti e presentati a vostro nome su fondi interprofessionali, avvisi regionali e programmi europei, a progetto o in collaborazione continuativa, con eventuale supporto in rendicontazione.",
+      "Piani e progetti scritti e presentati a vostro nome su fondi interprofessionali, avvisi regionali e programmi europei, con un incarico per ciascun progetto e, se serve, supporto in rendicontazione.",
     passaggi: [
       "Un primo confronto su avvisi, clienti e modalità di collaborazione.",
       "Accordo su tempi, compenso e documentazione che fornite voi.",

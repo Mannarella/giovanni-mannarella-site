@@ -595,7 +595,7 @@ export default function Collaborazioni() {
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
               <h2 className="text-4xl font-bold mb-3 text-foreground">Conosciamoci</h2>
-              <p className="text-lg text-foreground/70 mb-10">Se cerchi un progettista con cui costruire, anche a distanza, una collaborazione stabile sulla formazione finanziata, lasciami un recapito. Il curriculum è disponibile su richiesta.</p>
+              <p className="text-lg text-foreground/70 mb-10">Se cerchi un progettista con cui costruire, anche a distanza, una collaborazione sulla formazione finanziata, lasciami un recapito. Il curriculum è disponibile su richiesta.</p>
               <form onSubmit={handleSubmit} className="space-y-6 mb-10">
                 {antiBot.field}
                 <div>
