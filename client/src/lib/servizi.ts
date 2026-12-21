@@ -108,15 +108,15 @@ export const SERVIZI: Servizio[] = [
     slug: "progettista-enti",
     etichetta: "Per enti e consulenti",
     titolo: "Progettista esterno per enti",
-    lead: "Per enti di formazione e società di consulenza: scrivo e presento piani e progetti a vostro nome quando avvisi e call da presidiare superano le forze interne.",
-    cosaRicevi: "Piani e progetti scritti e presentati per i vostri clienti, a progetto o in collaborazione continuativa.",
+    lead: "Affianco enti di formazione e società di consulenza con competenza progettuale specialistica su fondi interprofessionali, avvisi regionali e programmi europei.",
+    cosaRicevi: "Un piano o un progetto completo, costruito sulle regole dell'avviso e sui fabbisogni dei vostri clienti.",
     perChi:
-      "Enti di formazione e società di consulenza che hanno più avvisi, call e clienti da seguire di quanti ne riesca a gestire lo staff interno.",
+      "Enti di formazione e società di consulenza che vogliono presentare piani e progetti solidi su avvisi specifici, avvalendosi di un professionista qualificato.",
     consegna:
-      "Piani e progetti scritti e presentati a vostro nome su fondi interprofessionali, avvisi regionali e programmi europei, a progetto o in collaborazione continuativa, con eventuale supporto in rendicontazione.",
+      "Analisi dei fabbisogni, progettazione delle attività e budget, costruiti insieme a voi e coerenti con il manuale dell'avviso o la guida del programma. Ogni piano è oggetto di un incarico specifico.",
     passaggi: [
-      "Un primo confronto su avvisi, clienti e modalità di collaborazione.",
-      "Accordo su tempi, compenso e documentazione che fornite voi.",
+      "Un primo confronto sull'avviso, sul cliente e sugli obiettivi del progetto.",
+      "Definizione dell'incarico: attività, tempi e documentazione necessaria.",
       "Progettazione e, se serve, caricamento sulle piattaforme dei fondi e degli enti finanziatori e supporto nella rendicontazione.",
     ],
     canali: ["Fondimpresa", "FonARCom", "Fon.Ter", "For.Te", "FSE+", "Erasmus+"],
