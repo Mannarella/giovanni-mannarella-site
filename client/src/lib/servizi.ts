@@ -111,7 +111,7 @@ export const SERVIZI: Servizio[] = [
     lead: "Affianco enti di formazione e società di consulenza con competenza progettuale specialistica su fondi interprofessionali, avvisi regionali e programmi europei.",
     cosaRicevi: "Un piano o un progetto completo, costruito sulle regole dell'avviso e sui fabbisogni dei vostri clienti.",
     perChi:
-      "Enti di formazione e società di consulenza che vogliono presentare piani e progetti solidi su avvisi specifici, avvalendosi di un progettista qualificato ai sensi della L. 4/2013.",
+      "Enti di formazione e società di consulenza che vogliono presentare piani e progetti solidi su avvisi specifici, avvalendosi di un professionista attestato ai sensi della L. 4/2013.",
     consegna:
       "Analisi dei fabbisogni, progettazione delle attività e budget, costruiti insieme a voi e coerenti con il manuale dell'avviso o la guida del programma. Ogni progetto è oggetto di un incarico specifico.",
     passaggi: [
