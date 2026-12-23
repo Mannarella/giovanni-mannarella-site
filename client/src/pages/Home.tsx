@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 import ShareButton from "@/components/ShareButton";
 import NewsModal, { NewsItem } from "@/components/NewsModal";
 import { useAntiBot } from "@/lib/antibot";
-import { Bando } from "@/lib/bandi";
+import { Bando, bandiVisibili } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { LinkedInFeed } from "@/components/LinkedInFeed";
 import { SERVIZI, SERVIZI_HOME, SERVIZIO_ENTI, INTRO_SERVIZI, getServizio } from "@/lib/servizi";
@@ -228,7 +228,7 @@ export default function Home() {
       .then((res) => res.json())
       .then((data) => {
         // Filtra: "Aperto" sempre + "In apertura" nei prossimi 3 mesi, max 5 righe
-        setBandi(filterBandi(data, 5));
+        setBandi(filterBandi(bandiVisibili(data as Bando[]), 5));
         setBandiLoading(false);
       })
       .catch(() => {

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useAntiBot } from "@/lib/antibot";
-import { Bando, extractRegione, extractTipologia, extractAmbito, extractLinea, bandoSlug } from "@/lib/bandi";
+import { Bando, extractRegione, extractTipologia, extractAmbito, extractLinea, bandoSlug, bandiVisibili } from "@/lib/bandi";
 import BandoModal from "@/components/BandoModal";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -150,12 +150,14 @@ export default function ArchivioOpportunita() {
     fetch("/bandi.json")
       .then((res) => res.json())
       .then((data) => {
-        setBandi(data);
+        // Nasconde le voci scadute e aggiorna lo stato "In apertura" -> "Aperto"
+        const visibili = bandiVisibili(data as Bando[]);
+        setBandi(visibili);
         setLoading(false);
         // Link diretto alla scheda: /opportunita?bando=<slug>
         const slug = new URLSearchParams(window.location.search).get("bando");
         if (slug) {
-          const found = data.find((b: Bando) => bandoSlug(b) === slug);
+          const found = visibili.find((b: Bando) => bandoSlug(b) === slug);
           if (found) setSchedaBando(found);
         }
       })

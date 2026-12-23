@@ -188,6 +188,30 @@ export function parseApertura(apertura: string): Date | null {
 }
 
 /**
+ * Stato effettivo dei bandi alla data indicata (di default oggi), calcolato
+ * dalle date di bandi.json senza bisogno di modificare il file:
+ * - le voci con scadenza datata già passata vengono tolte (il giorno della
+ *   scadenza la voce è ancora visibile, sparisce dal giorno dopo);
+ * - le voci "In apertura" la cui data di apertura è arrivata diventano
+ *   "Aperto" (la data di apertura resta per la scheda).
+ * Le voci con scadenza non datata ("fino esaurimento risorse") restano.
+ */
+export function bandiVisibili<T extends Bando>(bandi: T[], oggi: Date = new Date()): T[] {
+  const giorno = new Date(oggi);
+  giorno.setHours(0, 0, 0, 0);
+  return bandi
+    .filter((b) => {
+      const scadenza = parseApertura(b.scadenza);
+      return !scadenza || scadenza >= giorno;
+    })
+    .map((b) => {
+      if (b.stato !== "In apertura") return b;
+      const apertura = parseApertura(b.apertura);
+      return apertura && apertura <= giorno ? { ...b, stato: "Aperto" } : b;
+    });
+}
+
+/**
  * Testo dell'apertura per la scheda: "Aperto dal …" se la data è già
  * raggiunta, "In apertura dal …" se è futura. Senza data: "Già aperto"
  * per gli avvisi aperti, altrimenti il valore del campo.
