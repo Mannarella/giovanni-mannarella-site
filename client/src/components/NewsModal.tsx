@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { X, Download, ExternalLink, ArrowRight } from "lucide-react";
+import ShareButton from "@/components/ShareButton";
 import { Button } from "@/components/ui/button";
 
 export interface NewsItem {
@@ -11,20 +12,7 @@ export interface NewsItem {
   link?: string;
 }
 
-/**
- * Identificativo leggibile della news, ricavato dal titolo, usato nei link
- * diretti: /archivio-news?news=<slug>
- */
-export function newsSlug(news: NewsItem): string {
-  return news.title
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 80)
-    .replace(/-+$/g, "");
-}
+export { newsSlug } from "@/lib/newsSlug";
 
 // Una riga breve senza punteggiatura finale è un titoletto di paragrafo
 export function isSubtitle(line: string): boolean {
@@ -124,7 +112,7 @@ export default function NewsModal({ news, onClose }: Props) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4"
+      className="fixed inset-0 z-[70] flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
     >
@@ -132,7 +120,7 @@ export default function NewsModal({ news, onClose }: Props) {
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={onClose} />
 
       {/* Modal */}
-      <div className="relative w-full max-w-2xl max-h-[90vh] bg-background rounded-xl shadow-2xl flex flex-col border border-border overflow-hidden">
+      <div className="relative w-full max-w-2xl max-h-[90dvh] bg-background rounded-xl shadow-2xl flex flex-col border border-border overflow-hidden">
 
         {/* Header */}
         <div className="flex items-start justify-between gap-4 px-6 py-4 border-b border-border bg-card shrink-0">
@@ -239,7 +227,8 @@ export default function NewsModal({ news, onClose }: Props) {
         </div>
 
         {/* Footer */}
-        <div className="shrink-0 px-6 py-3 border-t border-border bg-card flex items-center justify-end">
+        <div className="shrink-0 px-6 py-3 border-t border-border bg-card flex items-center justify-end gap-6">
+          <ShareButton news={news} variant="label" menuPosition="above" />
           <button
             onClick={handleDownloadPdf}
             className="inline-flex items-center gap-2 text-sm text-foreground/60 hover:text-foreground font-medium transition-colors"

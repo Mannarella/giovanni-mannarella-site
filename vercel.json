@@ -22,6 +22,16 @@
   ],
   "rewrites": [
     {
+      "source": "/archivio-news",
+      "has": [
+        {
+          "type": "query",
+          "key": "news"
+        }
+      ],
+      "destination": "/api/news-og"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
