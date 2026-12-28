@@ -60,7 +60,8 @@ export function injectArticleMeta(html: string, news: NewsItem, slug: string): s
 
 export default async function handler(req, res) {
   const host = req.headers["x-forwarded-host"] || req.headers.host || "www.mannarella.com";
-  const base = `https://${host}`;
+  const proto = req.headers["x-forwarded-proto"] || "https";
+  const base = `${proto}://${host}`;
   const slug = typeof req.query?.news === "string" ? req.query.news : "";
 
   let html: string;
