@@ -496,8 +496,8 @@ export default function Home() {
           <h2 className="text-4xl font-bold mb-3 text-foreground">Ultime Opportunità</h2>
           <p className="text-lg text-foreground/70 mb-6 max-w-2xl">Scopri gli ultimi bandi aperti e in apertura nei prossimi 3 mesi.</p>
           <div className="mb-8">
-            <a href="/opportunita">
-              <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
+            <a href="/opportunita" className="inline-block max-w-full">
+              <Button className="bg-primary hover:bg-primary/90 text-primary-foreground max-w-full h-auto min-h-9 py-2 whitespace-normal text-left">
                 Vedi tutte le opportunità di finanziamento per la tua impresa
               </Button>
             </a>
